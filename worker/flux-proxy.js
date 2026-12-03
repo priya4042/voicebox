@@ -35,8 +35,9 @@ export function checkRequest(request, env, usedToday) {
 
 export function cleanBody(body) {
   const prompt = String(body?.prompt ?? '').slice(0, 2000).trim();
-  // Flux Schnell on Workers AI takes only prompt and steps; images are always 1024x1024
-  return { prompt };
+  // Flux Schnell on Workers AI takes prompt and steps (images are always 1024x1024); a whole-number seed keeps a character steadier
+  const seed = Number(body?.seed);
+  return Number.isInteger(seed) && seed >= 0 && seed < 2147483647 ? { prompt, seed } : { prompt };
 }
 
 const today = () => new Date().toISOString().slice(0, 10);
@@ -61,7 +62,14 @@ export default {
     await env.CAP?.put(key, String(used + 1), { expirationTtl: 3 * 86400 });
     let bin;
     try {
-      const out = await env.AI.run(MODEL, { prompt: body.prompt, steps: 4 });
+      let out;
+      try {
+        out = await env.AI.run(MODEL, { prompt: body.prompt, steps: 4, ...(body.seed !== undefined ? { seed: body.seed } : {}) });
+      } catch (err) {
+        // an older model schema without seed: try once more without it
+        if (body.seed === undefined) throw err;
+        out = await env.AI.run(MODEL, { prompt: body.prompt, steps: 4 });
+      }
       bin = Uint8Array.from(atob(out.image), (c) => c.charCodeAt(0));
     } catch (err) {
       return new Response(JSON.stringify({ error: 'ai failed', detail: String(err?.message ?? err).slice(0, 200) }), { status: 502, headers: { 'Content-Type': 'application/json', ...corsHeaders(origin) } });
