@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>How To Use Pauses In Text To Speech For Better Pacing</title>
+<meta name="description" content="Control the rhythm of your voiceover with sentence pauses, paragraph breaks and pause markers like [pause 1s] or [pause 400ms]. Examples for every situation.">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="How To Use Pauses In Text To Speech For Better Pacing">
+<meta property="og:description" content="Control the rhythm of your voiceover with sentence pauses, paragraph breaks and pause markers like [pause 1s] or [pause 400ms]. Examples for every situation.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/">
+<meta property="og:image" content="https://priya4042.github.io/voicebox/og/guide-using-pauses-in-text-to-speech.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/">
+<link rel="alternate" hreflang="en" href="https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/">
+<link rel="alternate" hreflang="hi" href="https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/hi/">
+<link rel="alternate" hreflang="x-default" href="https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/">
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Using Pauses In Text To Speech","description":"Control the rhythm of your voiceover with sentence pauses, paragraph breaks and pause markers like [pause 1s] or [pause 400ms]. Examples for every situation.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","mainEntityOfPage":"https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/","image":"https://priya4042.github.io/voicebox/og/guide-using-pauses-in-text-to-speech.png","author":{"@type":"Organization","name":"Priya Tech Labs"},"publisher":{"@type":"Organization","name":"VoiceBox Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Studio","item":"https://priya4042.github.io/voicebox/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://priya4042.github.io/voicebox/guides/"},{"@type":"ListItem","position":3,"name":"Using Pauses In Text To Speech","item":"https://priya4042.github.io/voicebox/guides/using-pauses-in-text-to-speech/"}]}</script>
+  <script type="module" crossorigin src="/voicebox/assets/main-Xy6AHFZX.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-DEbAvKDA.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
+</head>
+<body data-page="guides">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/guides/" data-nav="guides" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc article">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/voicebox/">Studio</a><span>/</span><a href="/voicebox/guides/">Guides</a><span>/</span><span>Using Pauses In Text To Speech</span></nav>
+<header class="art-hero">
+  <h1>Using Pauses In Text To Speech</h1>
+  <p class="art-meta"><span>Updated <time datetime="2026-12-03">3 December 2026</time></span><span>4 Min Read</span><a class="lang-link" href="/voicebox/guides/using-pauses-in-text-to-speech/hi/" hreflang="hi">हिंदी में पढ़ें</a></p>
+</header>
+<article class="art-body">
+<p>Pauses are the punctuation of speech. Without them, even a natural voice sounds like it is reading a list. With them in the right places, the same voice sounds thoughtful and easy to follow. VoiceBox Studio gives you three layers of pause control, and knowing when to use each one is the quickest way to improve a voiceover.</p>
+
+<h2>Layer 1: The Pause Between Sentences</h2>
+<p>This setting applies to every sentence in the text. It sets the overall rhythm of the piece.</p>
+<ul>
+<li><strong>Short:</strong> energetic content such as Shorts, Reels, ads and quick tips.</li>
+<li><strong>Medium:</strong> YouTube explainers, tutorials and product videos.</li>
+<li><strong>Longer:</strong> audiobooks, meditations, bedtime stories and study material.</li>
+</ul>
+<p>Speed and sentence pause work together. A fast speed with a slightly longer sentence pause can sound lively but still clear, while a slow speed with a long pause can start to drag. Change one at a time and listen.</p>
+
+<h2>Layer 2: Paragraph Pauses From Blank Lines</h2>
+<p>A blank line in your text adds a paragraph pause, a little longer than a sentence pause. This is the most natural way to structure a script, because it matches how people speak: a short breath between sentences, a longer one when the topic changes.</p>
+<p><code>The first step is choosing your beans. Lighter roasts taste brighter. Darker roasts taste deeper.</code></p>
+<p><code>(blank line)</code></p>
+<p><code>The second step is the grind.</code></p>
+<p>If your text arrives as one big block, split it into paragraphs before generating. It is the single biggest improvement for long scripts.</p>
+
+
+
+<h2>Layer 3: Exact Pause Markers</h2>
+<p>For precise control, type a marker where you want silence. Both seconds and milliseconds work:</p>
+<ul>
+<li><code>[pause 1s]</code> for one second.</li>
+<li><code>[pause 2s]</code> for two seconds.</li>
+<li><code>[pause 400ms]</code> for a short beat.</li>
+<li><code>[pause 250ms]</code> for a tiny hesitation.</li>
+</ul>
+<p>The marker is not read aloud and does not appear in your subtitles. It simply inserts silence at that point.</p>
+
+<h2>Where Pause Markers Help Most</h2>
+
+<h3>Before A Reveal</h3>
+<p><code>The person who sent the letter was [pause 600ms] her own brother.</code></p>
+<p>A short gap before the key word builds anticipation. Keep it under a second for short-form video, or the viewer may scroll away.</p>
+
+<h3>After A Question</h3>
+<p><code>What would you do with an extra hour every day? [pause 1s] Most people say they would read more.</code></p>
+<p>Giving the listener a moment to answer in their head makes the question feel real rather than rhetorical.</p>
+
+<h3>Counting And Lists</h3>
+<p><code>Three. [pause 400ms] Two. [pause 400ms] One.</code></p>
+<p><code>You need flour, [pause 250ms] water, [pause 250ms] salt, [pause 250ms] and time.</code></p>
+
+<h3>Lining Up With Your Edit</h3>
+<p>If you know a visual will appear, such as a chart or a product shot, add a pause so the voice stops while the viewer looks:</p>
+<p><code>Here is what the numbers looked like last year. [pause 2s] Notice the drop in March.</code></p>
+
+<h3>Scene Breaks In Stories And Audiobooks</h3>
+<p>Put a longer marker on its own line between scenes:</p>
+<p><code>She closed the door and did not look back.</code></p>
+<p><code>[pause 2s]</code></p>
+<p><code>Three years later, the phone rang.</code></p>
+
+<h3>Quiz And Study Audio</h3>
+<p><code>What is the capital of Australia? [pause 3s] Canberra.</code></p>
+<p>The gap gives the listener time to answer before hearing it. See <a href="/voicebox/guides/text-to-speech-for-studying/">text to speech for studying</a> for more ideas.</p>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Too many markers.</strong> If every sentence has a manual pause, the result sounds robotic in a different way. Let the sentence and paragraph settings do most of the work and save markers for special moments.</li>
+<li><strong>Using commas as pauses.</strong> Extra commas change how a sentence is read, not just how long the gap is. Use a marker when you want silence without changing the sentence.</li>
+<li><strong>Very long silences.</strong> More than about two seconds can sound like a mistake on short videos. Longer gaps suit meditations and study audio, not Reels.</li>
+<li><strong>Forgetting the subtitles.</strong> Subtitles are timed per sentence, so a long pause means the caption stays on screen a little longer. That is usually fine, but keep it in mind for fast-paced videos.</li>
+</ul>
+
+<h2>A Worked Example</h2>
+<p>Here is a short script using all three layers, with a medium sentence pause set in the <a href="/voicebox/">studio</a>:</p>
+<blockquote><p>Every night, the lighthouse keeper climbed the stairs. One hundred and twelve of them. [pause 400ms] He never missed a night.</p>
+<p>Until the night he did. [pause 1s]</p>
+<p>The next morning, the village found the light dark, and the door wide open.</p></blockquote>
+<p>The sentence pause keeps the rhythm steady, the blank lines separate the beats of the story, and two markers add weight exactly where it is needed. For more on shaping the words themselves, read <a href="/voicebox/guides/write-scripts-that-sound-natural/">how to write scripts that sound natural</a>.</p>
+
+</article>
+<aside class="cta-band"><div><strong>Try It In The Studio</strong><span>Free, no sign-up, runs in your browser.</span></div><a class="btn btn-signal btn-cta" href="/voicebox/?preset=audiobook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Start Now</span></a></aside>
+
+<section class="uc-related"><h2>Keep Reading</h2><ul class="card-grid"><li><a class="g-card" href="/voicebox/guides/write-scripts-that-sound-natural/"><span class="g-tag">Scriptwriting</span><strong>How To Write Scripts That Sound Natural Out Loud</strong><span class="g-desc">Text written for reading often sounds stiff when spoken. Learn how to write voiceover scripts with short sentences, spoken numbers and natural rhythm.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a class="g-card" href="/voicebox/guides/make-an-audiobook-chapter/"><span class="g-tag">Audiobook</span><strong>How To Make An Audiobook Chapter</strong><span class="g-desc">Prepare a manuscript chapter for narration: cleaning PDF text, scene break pauses, consistent character names, narrator voice choice and file naming.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
+      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
+      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>How To Make An Audiobook Chapter With Text To Speech</title>
+<meta name="description" content="Prepare a manuscript chapter for narration: cleaning PDF text, scene break pauses, consistent character names, narrator voice choice and file naming.">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="How To Make An Audiobook Chapter With Text To Speech">
+<meta property="og:description" content="Prepare a manuscript chapter for narration: cleaning PDF text, scene break pauses, consistent character names, narrator voice choice and file naming.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://priya4042.github.io/voicebox/guides/make-an-audiobook-chapter/">
+<meta property="og:image" content="https://priya4042.github.io/voicebox/og/guide-make-an-audiobook-chapter.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/guides/make-an-audiobook-chapter/">
+
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How To Make An Audiobook Chapter","description":"Prepare a manuscript chapter for narration: cleaning PDF text, scene break pauses, consistent character names, narrator voice choice and file naming.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","mainEntityOfPage":"https://priya4042.github.io/voicebox/guides/make-an-audiobook-chapter/","image":"https://priya4042.github.io/voicebox/og/guide-make-an-audiobook-chapter.png","author":{"@type":"Organization","name":"Priya Tech Labs"},"publisher":{"@type":"Organization","name":"VoiceBox Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Studio","item":"https://priya4042.github.io/voicebox/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://priya4042.github.io/voicebox/guides/"},{"@type":"ListItem","position":3,"name":"How To Make An Audiobook Chapter","item":"https://priya4042.github.io/voicebox/guides/make-an-audiobook-chapter/"}]}</script>
+  <script type="module" crossorigin src="/voicebox/assets/main-Xy6AHFZX.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-DEbAvKDA.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
+</head>
+<body data-page="guides">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/guides/" data-nav="guides" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc article">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/voicebox/">Studio</a><span>/</span><a href="/voicebox/guides/">Guides</a><span>/</span><span>How To Make An Audiobook Chapter</span></nav>
+<header class="art-hero">
+  <h1>How To Make An Audiobook Chapter</h1>
+  <p class="art-meta"><span>Updated <time datetime="2026-12-03">3 December 2026</time></span><span>4 Min Read</span></p>
+</header>
+<article class="art-body">
+<p>Turning a chapter into audio is a good way to hear your writing with fresh ears, make an accessible edition for readers who prefer listening, or produce a draft audiobook. The process is simple, but a little preparation makes the difference between something that sounds like a text file being read and something pleasant to listen to for an hour.</p>
+
+<h2>Start With Clean Text</h2>
+<p>The best source is the file you wrote in: a .docx, .md or .txt file. PDFs work too, as long as they contain real text rather than scanned page images. Exported PDFs often carry clutter that you never notice on the page but will hear immediately:</p>
+<ul>
+<li>Running headers with the book title or author name on every page.</li>
+<li>Page numbers in the middle of sentences.</li>
+<li>Footnote markers and footnote text.</li>
+<li>Words split across lines with hyphens, such as "remem- ber".</li>
+</ul>
+<p>Remove these before generating. Then press <strong>Clean Text</strong> to strip markdown symbols, links and emoji. Read the first page of the cleaned text quickly to confirm nothing odd remains.</p>
+
+<h2>Keep The Paragraphs</h2>
+<p>In VoiceBox Studio, a blank line between paragraphs adds a paragraph pause. Keep your paragraphs exactly as they are in the manuscript. If the text has lost its line breaks during copying, restore them, because a whole chapter read as one block is tiring to hear.</p>
+
+
+
+<h2>Mark Chapter Titles And Scene Breaks</h2>
+<p>Listeners need cues that a page gives visually. A pattern that works well:</p>
+<p><code>Chapter Three. The Crossing.</code></p>
+<p><code>[pause 1s]</code></p>
+<p><code>The river was higher than anyone had seen it in years...</code></p>
+<p>For scene breaks, replace the asterisks or ornament in your manuscript with a longer pause on its own line:</p>
+<p><code>[pause 2s]</code></p>
+<p>This gives the listener the same sense of a break that white space gives a reader. The guide on <a href="/voicebox/guides/using-pauses-in-text-to-speech/">using pauses</a> has more patterns.</p>
+
+<h2>Choose A Narrator Voice</h2>
+<p>For long listening, comfort matters more than personality. Generate the opening page with a few calm voices and listen for at least two minutes each, since a voice that sounds great for ten seconds can become tiring over time.</p>
+<ul>
+<li><strong>Fiction:</strong> Heart and Emma are warm, even voices that suit most genres.</li>
+<li><strong>Non-fiction and memoir:</strong> Michael and George sound clear and steady.</li>
+<li><strong>Other languages:</strong> Hindi, Spanish, French, Italian and Brazilian Portuguese voices are available.</li>
+</ul>
+<p>Use speed close to 1x. Slightly slower, around 0.9x to 0.95x, often suits literary fiction and bedtime listening. Increase the pause between sentences a little for dense prose. Once you choose, keep the same voice and settings for every chapter.</p>
+
+<h2>Lock In Character Names</h2>
+<p>Invented names and places are where synthetic voices most often go wrong, and inconsistency is worse than a single mistake. Before generating the whole book, list every unusual name and add it to the pronunciation dictionary with a sounds-like spelling:</p>
+<ul>
+<li><code>Caoimhe -&gt; KEE-va</code></li>
+<li><code>Thessaly -&gt; THESS-uh-lee</code></li>
+<li><code>Ysolde -&gt; ee-SOLD-uh</code></li>
+</ul>
+<p>Entries are saved on your device and apply to every chapter. You can export the list as JSON to keep it with your manuscript. More tips are in <a href="/voicebox/guides/pronunciation-fixes-for-names-and-brands/">pronunciation fixes for names and brands</a>.</p>
+
+<h2>Dialogue: One Voice Or Several</h2>
+<p>Most audiobooks use one narrator for everything, and that is the simplest approach here too. If you want a fuller cast, dialogue mode lets you start a line with a speaker tag. Define aliases at the top:</p>
+<p><code>Narrator = Heart</code><br><code>Tom = George</code></p>
+<p><code>[Narrator] He looked up from the map.</code><br><code>[Tom] We should have turned left at the bridge.</code></p>
+<p>This works well for stories with a few main characters. For a long novel, it adds a lot of tagging work, so consider it for short stories first. See <a href="/voicebox/guides/make-a-dialogue-or-podcast-with-multiple-voices/">making a dialogue with multiple voices</a>.</p>
+
+<h2>Generate And Review</h2>
+<p>Each conversion takes up to 50,000 characters, about 50 minutes of audio, so most chapters fit in one go. For longer chapters, use the In Parts option. Play it back with live captions on to follow along, note any problem words, fix them, and generate again.</p>
+
+<h2>Export And Name Files</h2>
+<p>Download WAV if you plan to master the audio or upload it somewhere with strict technical requirements, and MP3 for sharing and personal listening. Name files so they sort correctly:</p>
+<p><code>01-opening.mp3</code>, <code>02-the-letter.mp3</code>, <code>03-the-crossing.mp3</code></p>
+<p>Batch mode can process several chapter files at once and download them as one ZIP. Save each chapter as a project so you can revise and re-render later with identical settings.</p>
+
+<h2>Be Realistic About The Result</h2>
+<p>A neural voice gives clear, consistent narration, but it does not act out a scene the way a skilled human narrator can, and it has no emotion or pitch controls. It is excellent for drafts, proofreading by ear, accessible editions and personal listening. If you plan to sell the audiobook, check the store's rules on synthetic narration and read <a href="/voicebox/guides/commercial-use-of-ai-voices-explained/">commercial use of AI voices explained</a> first.</p>
+
+</article>
+<aside class="cta-band"><div><strong>Try It In The Studio</strong><span>Free, no sign-up, runs in your browser.</span></div><a class="btn btn-signal btn-cta" href="/voicebox/?preset=audiobook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Start Now</span></a></aside>
+
+<section class="uc-related"><h2>Keep Reading</h2><ul class="card-grid"><li><a class="g-card" href="/voicebox/guides/using-pauses-in-text-to-speech/"><span class="g-tag">Pauses</span><strong>Using Pauses In Text To Speech</strong><span class="g-desc">Control the rhythm of your voiceover with sentence pauses, paragraph breaks and pause markers like [pause 1s] or [pause 400ms]. Examples for every situation.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a class="g-card" href="/voicebox/guides/pronunciation-fixes-for-names-and-brands/"><span class="g-tag">Pronunciation</span><strong>Pronunciation Fixes For Names And Brands</strong><span class="g-desc">When a voice mispronounces a name, brand or acronym, fix it once with sounds-like spellings in a pronunciation dictionary. Examples and patterns that work.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
+      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
+      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>

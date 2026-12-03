@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>How To Add Subtitles To Reels And Shorts From A Script</title>
+<meta name="description" content="Make captions for Reels and Shorts that match your voiceover word for word. SRT vs VTT, burned-in caption styles, readable sentence length and safe areas.">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="How To Add Subtitles To Reels And Shorts From A Script">
+<meta property="og:description" content="Make captions for Reels and Shorts that match your voiceover word for word. SRT vs VTT, burned-in caption styles, readable sentence length and safe areas.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/">
+<meta property="og:image" content="https://priya4042.github.io/voicebox/og/guide-add-subtitles-to-reels.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/">
+<link rel="alternate" hreflang="en" href="https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/">
+<link rel="alternate" hreflang="hi" href="https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/hi/">
+<link rel="alternate" hreflang="x-default" href="https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/">
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How To Add Subtitles To Reels And Shorts","description":"Make captions for Reels and Shorts that match your voiceover word for word. SRT vs VTT, burned-in caption styles, readable sentence length and safe areas.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","mainEntityOfPage":"https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/","image":"https://priya4042.github.io/voicebox/og/guide-add-subtitles-to-reels.png","author":{"@type":"Organization","name":"Priya Tech Labs"},"publisher":{"@type":"Organization","name":"VoiceBox Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Studio","item":"https://priya4042.github.io/voicebox/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://priya4042.github.io/voicebox/guides/"},{"@type":"ListItem","position":3,"name":"How To Add Subtitles To Reels And Shorts","item":"https://priya4042.github.io/voicebox/guides/add-subtitles-to-reels/"}]}</script>
+  <script type="module" crossorigin src="/voicebox/assets/main-Xy6AHFZX.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-DEbAvKDA.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
+</head>
+<body data-page="guides">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/guides/" data-nav="guides" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc article">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/voicebox/">Studio</a><span>/</span><a href="/voicebox/guides/">Guides</a><span>/</span><span>How To Add Subtitles To Reels And Shorts</span></nav>
+<header class="art-hero">
+  <h1>How To Add Subtitles To Reels And Shorts</h1>
+  <p class="art-meta"><span>Updated <time datetime="2026-12-03">3 December 2026</time></span><span>4 Min Read</span><a class="lang-link" href="/voicebox/guides/add-subtitles-to-reels/hi/" hreflang="hi">हिंदी में पढ़ें</a></p>
+</header>
+<article class="art-body">
+<p>A large share of people scroll through Reels and Shorts with the sound off, and even those with sound on read along. Captions are no longer optional for short-form video. The good news: if your voiceover comes from a script, your captions can come from the same script, which means no transcription errors and no time spent fixing misheard words.</p>
+
+<h2>Two Ways To Add Captions</h2>
+<p>You have two options, and each suits a different workflow.</p>
+<ul>
+<li><strong>Subtitle files (SRT or VTT):</strong> separate files you import into your editor or upload to a platform. They can be edited and restyled later.</li>
+<li><strong>Burned-in captions:</strong> text drawn into the video itself. They look the same everywhere and cannot be turned off, which is what most short-form creators want.</li>
+</ul>
+<p>VoiceBox Studio gives you both. Every voiceover comes with SRT and VTT files timed per sentence, and the video maker can burn captions straight into a 9:16 MP4.</p>
+
+<h2>What An SRT File Looks Like</h2>
+<p>An SRT file is plain text: a number, a time range and the words.</p>
+<p><code>1</code><br><code>00:00:00,000 --&gt; 00:00:02,600</code><br><code>This one habit saved me hours every week.</code></p>
+<p><code>2</code><br><code>00:00:02,900 --&gt; 00:00:05,400</code><br><code>And it takes two minutes in the morning.</code></p>
+<p>VTT is almost the same, with a "WEBVTT" header and a dot instead of a comma in the times. Use SRT for most video editors and YouTube; use VTT for web players and course platforms.</p>
+
+
+
+<h2>Write Sentences That Make Good Captions</h2>
+<p>Since each sentence becomes one caption, your sentence length decides how much text appears on screen at once. On a phone held upright, long captions are hard to read before they disappear.</p>
+<ul>
+<li>Aim for sentences of about 6 to 12 words in short-form scripts.</li>
+<li>Split long sentences into two. "I tried every app, and none of them worked until I found this one" becomes "I tried every app. None of them worked. Until I found this one."</li>
+<li>Avoid symbols and emoji in the text. Press <strong>Clean Text</strong> to remove leftovers from copied text.</li>
+<li>Spell names and brands correctly in the script. Captions show exactly what you typed.</li>
+</ul>
+
+<h2>Choose A Caption Style</h2>
+<p>The video maker offers three burned-in styles:</p>
+<ul>
+<li><strong>Bold Creator:</strong> large, thick, high-contrast text. The safest choice for readability and the familiar look of most short-form channels.</li>
+<li><strong>Minimal:</strong> smaller, cleaner text that does not dominate the frame. Good for calm, aesthetic or photo-led content.</li>
+<li><strong>Karaoke:</strong> highlights each word as it is spoken. It adds movement to static backgrounds and keeps eyes on the screen.</li>
+</ul>
+<p>Pick one style for your channel and stick with it, the same way you would keep the same voice.</p>
+
+<h2>Mind The Safe Area</h2>
+<p>Short-form apps place buttons, usernames and descriptions over the bottom and right side of your video. If captions sit too low, they get covered. Before you publish a series, upload one test video privately or view it in the app's preview and check that nothing important is hidden. Keep any important text in your images away from the edges too.</p>
+
+<h2>Step By Step</h2>
+<ol>
+<li>Write a short script with short sentences, roughly 100 to 120 words for a 45 second clip.</li>
+<li>Paste it into the <a href="/voicebox/">studio</a>, pick a voice and set the speed, often 1.1x for short-form.</li>
+<li>Open the video maker and choose the 9:16 format.</li>
+<li>Pick a background: a colour or gradient theme, your images as a slideshow, or a video loop.</li>
+<li>Choose Bold Creator, Minimal or Karaoke captions.</li>
+<li>Optionally add background music, with ducking on so it sits under the voice, and waveform bars for movement.</li>
+<li>Export the MP4. Browsers without WebCodecs save WebM instead.</li>
+<li>Download the SRT as well if you want a separate caption track on platforms that support one.</li>
+</ol>
+
+<h2>Already Have A Subtitle File?</h2>
+<p>You can upload an existing .srt or .vtt file. Its text is read in, so you can re-voice it with a new voice and get fresh audio with new matching timings. This is handy when you want to turn an older video's captions into a new short.</p>
+
+<h2>Dialogue Captions</h2>
+<p>If your short has two speakers, use dialogue mode with speaker tags like <code>[Heart]</code> and <code>[Michael]</code>. The speaker names are included in the subtitles, which helps viewers follow who is talking even with the sound off.</p>
+
+<h2>Quick Checks Before Posting</h2>
+<ul>
+<li>Every caption can be read comfortably before it changes.</li>
+<li>No caption is hidden by app buttons.</li>
+<li>Names, numbers and brands are spelled correctly.</li>
+<li>The first caption is a hook, not a greeting.</li>
+</ul>
+<p>If you are making shorts to promote a longer video, the next step is promoting your long YouTube video with shorts.</p>
+
+</article>
+<aside class="cta-band"><div><strong>Try It In The Studio</strong><span>Free, no sign-up, runs in your browser.</span></div><a class="btn btn-signal btn-cta" href="/voicebox/?preset=shorts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Start Now</span></a></aside>
+
+<section class="uc-related"><h2>Keep Reading</h2><ul class="card-grid"><li><a class="g-card" href="/voicebox/guides/how-to-make-a-youtube-voiceover/"><span class="g-tag">YouTube</span><strong>How To Make A YouTube Voiceover</strong><span class="g-desc">A practical step-by-step guide to making a YouTube voiceover from your script: writing, voice choice, pauses, pronunciation fixes, subtitles and export.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
+      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
+      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>
