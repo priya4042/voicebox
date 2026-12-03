@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Your Projects – VoiceBox Studio</title>
+<meta name="description" content="Open, rename, duplicate, export and import your saved VoiceBox Studio projects. Projects are stored only in this browser.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/projects/">
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/projects-Bkndm5VF.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-CqwKCW1m.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-K4XVE8IV.js">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-GPhMVXIn.css">
+</head>
+<body data-page="projects">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc projects-page">
+<header class="doc-hero">
+  <h1 data-i18n="proj.title">Your Projects</h1>
+  <p data-i18n="proj.sub">Saved only in this browser. Export a project to move it to another device.</p>
+</header>
+<div class="tool-row proj-actions">
+  <a class="btn btn-signal" href="/voicebox/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="proj.new">New Project</span></a>
+  <button type="button" class="btn btn-ghost" id="projImport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg><span data-i18n="proj.import">Import Project</span></button>
+</div>
+<ul class="proj-list" id="projList"></ul>
+<div class="proj-empty" id="projEmpty" hidden>
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 18a4 4 0 0 1 4-4h12l5 5h23a4 4 0 0 1 4 4v23a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><path d="M24 34h16M32 26v16"/></svg>
+  <p data-i18n="proj.empty">No projects yet. In the studio, press Save Project to keep your work here.</p>
+</div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>
