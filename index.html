@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>VoiceBox Studio – Free Text To Speech In Your Browser</title>
+<meta name="description" content="Free text to speech with 28 natural English voices. Runs fully in your browser, so your text never leaves your device. Download WAV or MP3, no sign-up.">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="VoiceBox Studio – Free Text To Speech In Your Browser">
+<meta property="og:description" content="Natural English voices that run on your own device. Private, free, works offline.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://priya4042.github.io/voicebox/">
+<meta property="og:image" content="https://priya4042.github.io/voicebox/icons/og.png">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/">
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/index-CQCRizgA.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BxbIeMIO.js">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/index-BmvGMUfH.css">
+</head>
+<body data-page="studio">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap ad-row ad-row-top"></div>
+
+<main id="main" class="wrap studio-page">
+  <section class="intro" aria-labelledby="heroTitle">
+    <h1 id="heroTitle" class="hero-title" data-i18n="hero.title">Studio Voices, Made Right In Your Browser</h1>
+    <p class="hero-sub" data-i18n="hero.sub">Paste a script, pick a voice and get natural speech as WAV or MP3. Free, no sign-up, and your text never leaves this device.</p>
+    <ul class="hero-points">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M10 18h4"/></svg><span data-i18n="hero.p1">Runs On Your Device</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg><span data-i18n="hero.p2">28 English Voices</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5a14 14 0 0 1 18 0M6.5 13a9 9 0 0 1 11 0M10 16.5a4 4 0 0 1 4 0"/><path d="M3 3l18 18"/></svg><span data-i18n="hero.p3">Works Offline</span></li>
+    </ul>
+  </section>
+
+  <div class="studio-grid">
+    <div class="studio-main">
+      <section class="engine" id="engine" data-state="prompt" aria-live="polite">
+        <div class="engine-prompt">
+          <div class="engine-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+          </div>
+          <div class="engine-copy">
+            <h2 data-i18n="engine.promptTitle">Download The Voice Engine Once</h2>
+            <p id="enginePromptText"></p>
+          </div>
+          <div class="engine-cta">
+            <button type="button" class="btn btn-signal" id="engineLoadBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="engine.promptBtn">Download Voice Engine</span></button>
+            <p class="engine-data" id="engineData"></p>
+          </div>
+        </div>
+        <div class="engine-loading">
+          <div class="loader-orb">
+            <canvas id="loaderOrb" aria-hidden="true"></canvas>
+            <div class="loader-center">
+              <span class="loader-pct mono" id="loaderPct">0%</span>
+              <span class="loader-bytes mono" id="loaderBytes"></span>
+            </div>
+          </div>
+          <div class="loader-copy">
+            <h2 data-i18n="engine.loaderTitle">Loading The Voice Engine</h2>
+            <ol class="loader-stages" id="loaderStages">
+              <li data-stage="fetch"><span class="stage-dot"></span><span data-i18n="engine.stageFetch">Fetching The Voice Model</span></li>
+              <li data-stage="prepare"><span class="stage-dot"></span><span data-i18n="engine.stagePrepare">Preparing Your Device</span></li>
+              <li data-stage="tune"><span class="stage-dot"></span><span data-i18n="engine.stageTune">Tuning Estimates For Your Device</span></li>
+            </ol>
+            <p class="loader-offline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="engine.offline">Downloaded Once, Then Works Offline</span></p>
+          </div>
+        </div>
+        <div class="engine-error">
+          <p data-i18n="engine.error">The voice engine could not load. Check your connection and try again.</p>
+          <button type="button" class="btn btn-ghost" id="engineRetryBtn" data-i18n="engine.retry">Try Again</button>
+        </div>
+      </section>
+
+      <div class="desk">
+        <section class="panel script-panel" aria-labelledby="scriptTitle">
+          <header class="panel-head">
+            <h2 id="scriptTitle" data-i18n="script.title">Script</h2>
+            <div class="tool-row">
+              <button type="button" class="chip-btn" id="insertPauseBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><span data-i18n="script.insertPause">Insert Pause</span></button>
+              <button type="button" class="chip-btn" id="sampleBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></svg><span data-i18n="script.sample">Sample Text</span></button>
+              <button type="button" class="chip-btn" id="clearBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-i18n="script.clear">Clear</span></button>
+            </div>
+          </header>
+          <div class="parts-bar" id="partsBar" hidden></div>
+          <label for="script" class="sr-only" data-i18n="script.label">Text To Convert</label>
+          <div class="script-well">
+            <textarea id="script" maxlength="50000" spellcheck="true" autocomplete="off" data-i18n-ph="script.placeholder"></textarea>
+          </div>
+          <div class="clean-row">
+            <label class="switch switch-sm"><input type="checkbox" id="cleanToggle" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.toggle">Clean Text</span></label>
+            <button type="button" class="icon-btn icon-btn-sm" id="cleanOptsBtn" popovertarget="cleanPop" data-i18n-aria="clean.options" data-i18n-title="clean.options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+            <div class="popover" id="cleanPop" popover>
+              <p class="pop-title" data-i18n="clean.options">Cleaning Options</p>
+              <label class="switch switch-sm"><input type="checkbox" id="cleanEmoji" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.emoji">Remove Emoji</span></label>
+              <label class="switch switch-sm"><input type="checkbox" id="cleanLinks" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.links">Remove Links</span></label>
+              <label class="switch switch-sm"><input type="checkbox" id="cleanSymbols" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.symbols">Read Symbols Like &amp; And %</span></label>
+              <p class="hint" data-i18n="clean.linksOff">When off, links are read as the word "link".</p>
+              <p class="hint" data-i18n="clean.optionsHint">Markdown marks are removed.</p>
+            </div>
+            <button type="button" class="chip-btn" id="cleanPreviewBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg><span data-i18n="clean.preview">Preview Cleaned Text</span></button>
+            <span class="spoken mono" id="spokenCount" hidden></span>
+          </div>
+          <div class="script-foot">
+            <p class="estimate" id="estimate" aria-live="polite"></p>
+            <p class="counter mono"><span id="charCount">0</span><span class="counter-max"> / 50,000</span></p>
+          </div>
+          <div class="char-meter" aria-hidden="true"><span id="charMeter"></span></div>
+          <p class="note note-hindi" id="hindiNote" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span data-i18n="script.hindi">Hindi voices are coming soon.</span></p>
+          <div class="long-notice" id="longNotice" hidden role="region" aria-labelledby="longTitle">
+            <div>
+              <h3 id="longTitle" data-i18n="long.title">This Is A Long One</h3>
+              <p id="longText"></p>
+            </div>
+            <div class="long-actions">
+              <button type="button" class="btn btn-signal btn-sm" id="longStartBtn" data-i18n="long.start">Start</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="longPartsBtn" data-i18n="long.parts">Make It In Parts</button>
+              <button type="button" class="btn btn-text btn-sm" id="longCancelBtn" data-i18n="long.cancel">Not Now</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel console-panel" aria-labelledby="voiceTitle">
+          <div class="console-top">
+            <h2 id="voiceTitle" data-i18n="console.voice">Voice</h2>
+            <span class="engine-chip" id="engineChip" data-state="idle"><span class="dot"></span><span id="engineChipText"></span></span>
+          </div>
+          <button type="button" class="voice-current" id="voiceCurrent" aria-haspopup="dialog">
+            <span class="voice-avatar" id="voiceAvatar" aria-hidden="true"></span>
+            <span class="voice-meta">
+              <strong id="voiceName">Heart</strong>
+              <span id="voiceGroup">US Female</span>
+            </span>
+            <span class="voice-browse"><span data-i18n="console.browse">All Voices</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+          </button>
+          <p class="mini-label" data-i18n="console.popular">Popular Picks</p>
+          <div class="popular-row" id="popularRow" role="radiogroup" aria-labelledby="voiceTitle"></div>
+
+          <div class="sliders">
+            <div class="slider">
+              <div class="slider-head"><label for="speed" data-i18n="console.speed">Speed</label><output id="speedOut" class="mono" for="speed">1.00×</output></div>
+              <input type="range" id="speed" min="0.5" max="2" step="0.05" value="1">
+            </div>
+            <div class="slider">
+              <div class="slider-head"><label for="gap" data-i18n="console.pause">Pause Between Sentences</label><output id="gapOut" class="mono" for="gap">0.25 s</output></div>
+              <input type="range" id="gap" min="0" max="1.5" step="0.05" value="0.25">
+            </div>
+            <div class="slider">
+              <div class="slider-head"><label for="volume" data-i18n="console.volume">Volume</label><output id="volumeOut" class="mono" for="volume">100%</output></div>
+              <input type="range" id="volume" min="0" max="150" step="5" value="100">
+            </div>
+          </div>
+
+          <button type="button" class="convert-btn" id="convertBtn">
+            <span class="rec" aria-hidden="true"></span>
+            <span class="convert-label" data-i18n="console.convert">Convert To Speech</span>
+            <kbd class="convert-kbd" aria-hidden="true">Ctrl ↵</kbd>
+          </button>
+
+          <details class="more">
+            <summary><span data-i18n="console.more">More Options</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="more-body">
+              <label class="switch"><input type="checkbox" id="chimeToggle" checked><span class="track" aria-hidden="true"></span><span data-i18n="console.chime">Chime When Done</span></label>
+              <label class="switch"><input type="checkbox" id="notifyToggle"><span class="track" aria-hidden="true"></span><span data-i18n="console.notify">Notify Me When Done</span></label>
+              <div class="field">
+                <label for="engineSelect" data-i18n="console.engine">Voice Engine</label>
+                <select id="engineSelect"></select>
+                <p class="hint" data-i18n="console.engineNote">Changing the engine reloads the page.</p>
+              </div>
+              <p class="hint" data-i18n="console.pitchNote">Pitch control is not offered.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+
+      <section class="panel monitor" id="monitor" data-state="idle" aria-labelledby="monitorTitle">
+        <h2 id="monitorTitle" class="sr-only" data-i18n="monitor.title">Monitor</h2>
+        <div class="m-idle">
+          <div class="idle-wave" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div>
+            <h3 data-i18n="monitor.idleTitle">Your Audio Will Appear Here</h3>
+            <p data-i18n="monitor.idleText">Press Convert To Speech and your voice track lands here, ready to play and download.</p>
+          </div>
+        </div>
+
+        <div class="m-run">
+          <div class="run-orb">
+            <canvas id="runOrb" aria-hidden="true"></canvas>
+            <div class="run-center">
+              <span class="run-pct" id="runPct">0%</span>
+              <span class="run-part mono" id="runPart"></span>
+            </div>
+          </div>
+          <div class="run-info">
+            <p class="run-status" id="runStatus" aria-live="off"></p>
+            <dl class="run-stats">
+              <div><dt data-i18n="monitor.elapsed">Elapsed</dt><dd class="mono" id="runElapsed">00:00</dd></div>
+              <div><dt data-i18n="monitor.left">Time Left</dt><dd id="runLeft">–</dd></div>
+            </dl>
+            <div class="run-listen" id="runListen" hidden>
+              <span class="listen-badge"><span class="live-dot"></span><span data-i18n="monitor.canListen">You Can Start Listening Now</span></span>
+              <button type="button" class="btn btn-cue btn-sm" id="listenBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span id="listenLabel" data-i18n="monitor.listenNow">Listen Now</span></button>
+            </div>
+            <button type="button" class="btn btn-text btn-sm run-cancel" id="cancelBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg><span data-i18n="console.cancel">Cancel</span></button>
+          </div>
+          <div class="run-tape" id="runTape" aria-hidden="true"></div>
+          <div class="sr-only" role="progressbar" id="runBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progress"></div>
+        </div>
+
+        <div class="m-done">
+          <div class="done-head">
+            <div class="done-badge" aria-hidden="true">
+              <svg viewBox="0 0 52 52"><circle class="done-ring" cx="26" cy="26" r="23"/><path class="done-check" d="M15 27l7.5 7.5L37.5 19"/></svg>
+              <span class="burst"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="done-title">
+              <h3 id="doneTitle" data-i18n="monitor.readyTitle">Your Audio Is Ready</h3>
+              <p id="doneNote" hidden></p>
+            </div>
+            <dl class="done-stats">
+              <div><dt data-i18n="monitor.length">Length</dt><dd class="mono" id="doneLength">00:00</dd></div>
+              <div><dt data-i18n="monitor.took">Made In</dt><dd id="doneTook">–</dd></div>
+              <div><dt data-i18n="monitor.voice">Voice</dt><dd id="doneVoice">–</dd></div>
+            </dl>
+          </div>
+          <div class="player">
+            <button type="button" class="play-btn" id="playBtn" aria-label="Play">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+            </button>
+            <canvas class="wave" id="wave" tabindex="0" role="slider" aria-valuemin="0" data-i18n-aria="monitor.seek"></canvas>
+            <span class="time mono" id="playTime">00:00 / 00:00</span>
+          </div>
+          <div class="done-actions">
+            <button type="button" class="btn btn-signal" id="wavBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="monitor.wav">Download WAV</span></button>
+            <button type="button" class="btn btn-ghost" id="mp3Btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span id="mp3Label" data-i18n="monitor.mp3">Download MP3</span><span class="btn-fill" id="mp3Fill"></span></button>
+            <button type="button" class="btn btn-text" id="newBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="monitor.new">Make Another</span></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="ad-row ad-row-after"></div>
+      <div class="ad-row"></div>
+
+      <section class="history" id="history" aria-labelledby="historyTitle">
+        <header class="history-head">
+          <div>
+            <h2 id="historyTitle" data-i18n="history.title">History</h2>
+            <p data-i18n="history.sub">Your last 20 conversions, saved only on this device.</p>
+          </div>
+          <button type="button" class="btn btn-text btn-sm" id="historyClearBtn" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg><span data-i18n="history.clear">Clear All</span></button>
+        </header>
+        <ol class="history-list" id="historyList"></ol>
+        <p class="history-empty" id="historyEmpty" data-i18n="history.empty">Nothing here yet. Your conversions will show up here.</p>
+        <template id="historyFeedAd"><li class="history-ad"></li></template>
+      </section>
+    </div>
+    <div class="side-rail"></div>
+  </div>
+</main>
+
+<dialog class="voice-dialog" id="voiceDialog" aria-labelledby="voiceDialogTitle">
+  <div class="vd-head">
+    <h2 id="voiceDialogTitle" data-i18n="voices.title">Choose A Voice</h2>
+    <button type="button" class="icon-btn" id="voiceDialogClose" data-i18n-aria="voices.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="vd-tabs" role="tablist" id="voiceTabs"></div>
+  <p class="vd-note" id="voiceDialogNote" hidden data-i18n="voices.needEngine">Previews play once the voice engine is loaded.</p>
+  <div class="vd-grid" id="voiceGrid"></div>
+</dialog>
+
+<dialog class="clean-dialog" id="cleanDialog" aria-labelledby="cleanDialogTitle">
+  <div class="vd-head">
+    <h2 id="cleanDialogTitle" data-i18n="clean.title">What Will Be Spoken</h2>
+    <button type="button" class="icon-btn" id="cleanDialogClose" data-i18n-aria="clean.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="clean-legend"><del data-i18n="clean.removed">Removed</del><ins data-i18n="clean.added">Added</ins><mark data-i18n="clean.pause">Pause</mark></p>
+  <p class="clean-msg" id="cleanMsg" hidden></p>
+  <div class="clean-view" id="cleanView" tabindex="0"></div>
+</dialog>
+
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>

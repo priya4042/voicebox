@@ -1,0 +1,4 @@
+# Placeholder. After AdSense approval, replace this line with the line AdSense gives you, for example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Note: crawlers read ads.txt only at the domain root (https://priya4042.github.io/ads.txt),
+# so the same line must also go into the priya4042.github.io repository.
