@@ -1,7 +1,7 @@
 // VoiceBox Studio service worker: offline app shell + cross-origin isolation headers
-const VERSION = '29fa99db9a';
+const VERSION = 'b2d31fab9f';
 const ISOLATE = true;
-const PRECACHE = ["./","./assets/404-BBu-G9cA.js","./assets/doc-4YgjG1a8.js","./assets/faq-BBu-G9cA.js","./assets/how-it-works-BBu-G9cA.js","./assets/index-BmvGMUfH.css","./assets/index-CQCRizgA.js","./assets/licences-BBu-G9cA.js","./assets/main-BxbIeMIO.js","./assets/main-D8e8tkz1.css","./assets/mp3.worker-DUQ4OMHM.js","./assets/privacy-BBu-G9cA.js","./assets/terms-BBu-G9cA.js","./assets/tts.worker-Cx--yWds.js","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-128.png","./icons/icon-144.png","./icons/icon-152.png","./icons/icon-192.png","./icons/icon-256.png","./icons/icon-384.png","./icons/icon-48.png","./icons/icon-512.png","./icons/icon-72.png","./icons/icon-96.png","./icons/maskable-192.png","./icons/maskable-512.png","./icons/og.png","./manifest.webmanifest","./ort/ort-wasm-simd-threaded.jsep.mjs","./ort/ort-wasm-simd-threaded.jsep.wasm","./theme-init.js"];
+const PRECACHE = ["./","./assets/404-DbLrrMwr.js","./assets/doc-Dat22TIm.js","./assets/faq-DbLrrMwr.js","./assets/how-it-works-DbLrrMwr.js","./assets/index-DYbkPnzs.css","./assets/index-gv1mLzUA.js","./assets/licences-DbLrrMwr.js","./assets/main-BBmA5KcZ.js","./assets/main-D8e8tkz1.css","./assets/mp3.worker-DUQ4OMHM.js","./assets/privacy-DbLrrMwr.js","./assets/terms-DbLrrMwr.js","./assets/tts.worker-Ddw1vFlW.js","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-128.png","./icons/icon-144.png","./icons/icon-152.png","./icons/icon-192.png","./icons/icon-256.png","./icons/icon-384.png","./icons/icon-48.png","./icons/icon-512.png","./icons/icon-72.png","./icons/icon-96.png","./icons/maskable-192.png","./icons/maskable-512.png","./icons/og.png","./manifest.webmanifest","./ort/ort-wasm-simd-threaded.jsep.mjs","./ort/ort-wasm-simd-threaded.jsep.wasm","./theme-init.js"];
 const SHELL = 'vb-shell-' + VERSION;
 const RUNTIME = 'vb-runtime';
 
@@ -93,7 +93,7 @@ self.addEventListener('fetch', (e) => {
       const hit = (await fromShell(req.url)) || (await (await caches.open(RUNTIME)).match(req));
       if (hit) return withHeaders(hit);
       const net = await fetch(req);
-      if (net.ok && /\/assets\//.test(url.pathname)) {
+      if (net.ok && /\/(assets|espeak)\//.test(url.pathname)) {
         const cache = await caches.open(RUNTIME);
         cache.put(req, net.clone());
       }
