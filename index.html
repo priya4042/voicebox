@@ -20,11 +20,11 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/index-DmjWR1b9.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BzsXzc0I.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-DpBcpFIr.js">
+  <script type="module" crossorigin src="/voicebox/assets/index-D14-d0ms.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BdZLzQol.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-Ds5EsuEV.js">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DgOJOss3.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-QqCmhDWk.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-B9PsX0vS.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/index-BmvGMUfH.css">
 </head>
 <body data-page="studio">
@@ -128,6 +128,8 @@
               <button type="button" class="chip-btn" id="insertPauseBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><span data-i18n="script.insertPause">Insert Pause</span></button>
               <button type="button" class="chip-btn" id="uploadBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg><span data-i18n="upload.btn">Upload File</span></button>
               <button type="button" class="chip-btn" id="dialogueBtn" aria-expanded="false" aria-controls="dlgPalette"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11v8H8l-4 3zM15 9h5v8l-3-2h-6v-2"/></svg><span data-i18n="dlg.btn">Dialogue</span></button>
+              <button type="button" class="chip-btn" id="exprBtn" aria-expanded="false" aria-controls="exprPalette"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16c3-8 5-8 8 0s5 8 8 0"/></svg><span data-i18n="ex.btn">Expression</span></button>
+              <button type="button" class="chip-btn" id="sfxBtn" aria-expanded="false" aria-controls="sfxPalette"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg><span data-i18n="sfx.btn">Sound Effects</span></button>
               <button type="button" class="chip-btn" id="sampleBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></svg><span data-i18n="script.sample">Sample Text</span></button>
               <button type="button" class="chip-btn" id="clearBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span data-i18n="script.clear">Clear</span></button>
             </div>
@@ -140,6 +142,7 @@
             <div class="dlg-chips" id="dlgChips"></div>
             <p class="hint" data-i18n="dlg.hint">Click a voice to start a line with its tag.</p>
           </div>
+          <div id="tagPalettes"></div>
           <div class="parts-bar" id="partsBar" hidden></div>
           <label for="script" class="sr-only" data-i18n="script.label">Text To Convert</label>
           <div class="script-well">
@@ -241,6 +244,8 @@
             </div>
           </div>
 
+          <div id="fxBox"></div>
+
           <button type="button" class="convert-btn" id="convertBtn">
             <span class="rec" aria-hidden="true"></span>
             <span class="convert-label" data-i18n="console.convert">Convert To Speech</span>
@@ -321,6 +326,7 @@
             <canvas class="wave" id="wave" tabindex="0" role="slider" aria-valuemin="0" data-i18n-aria="monitor.seek"></canvas>
             <span class="time mono" id="playTime">00:00 / 00:00</span>
           </div>
+          <p class="loud-readout mono" id="loudReadout" hidden></p>
           <p class="live-caption" id="liveCaption" aria-live="off"><span class="lc-speaker" id="liveSpeaker"></span><span id="liveText"></span></p>
           <div class="done-actions">
             <button type="button" class="btn btn-signal" id="wavBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="monitor.wav">Download WAV</span></button>
