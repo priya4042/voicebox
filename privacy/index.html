@@ -18,9 +18,9 @@
 <link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
-<script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/main-Cof1xrqp.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/doc-DcjIGu9i.js"></script>
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/main-B76OgSL1.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-BeGDGc9p.js"></script>
   <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DgOJOss3.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
 </head>
@@ -69,7 +69,7 @@
     <li>A small speed measurement of your device, used to estimate how long a conversion will take.</li>
   </ul>
   <h2>What Is Downloaded</h2>
-  <p>To run the voice, your browser downloads the voice model and voice files from Hugging Face (huggingface.co and its content network). Like any website, Hugging Face can see the IP address and browser details of that download request. No text you type is ever included in those requests.</p>
+  <p>To run the voice, your browser downloads the voice model and voice files from Hugging Face (huggingface.co and its content network). Like any website, Hugging Face can see the IP address and browser details of that download request. No text you type is ever included in those requests. The speech to text (Whisper) and offline translation models are downloaded the same way, only when you use those tools; your audio, video and text are processed on your device and never uploaded.</p>
   <h2>What We Do Not Do</h2>
   <ul>
     <li>We do not use analytics, tracking pixels or third-party cookies.</li>
@@ -79,7 +79,7 @@
   <h2>Optional Services You Turn On Yourself</h2>
   <p>Some tools can use outside services, but only if you add your own key or address in Settings. Nothing is sent to them otherwise. Keys are stored only in this browser and are never included in exported projects.</p>
   <ul>
-    <li><strong>AI Pick and AI Describe (Google Gemini):</strong> your story text is sent to Google with your key.</li>
+    <li><strong>AI Pick, AI Describe and AI translation (Google Gemini):</strong> your story or script text is sent to Google with your key.</li>
     <li><strong>Openverse (api.openverse.org):</strong> with no key, the short search phrase for a scene is sent to Openverse, and chosen photos are loaded through its image proxy.</li>
     <li><strong>Pexels and Pixabay:</strong> the short search phrase for a scene is sent to search their libraries, and the photo or clip you choose is downloaded from them.</li>
     <li><strong>AI images (your Cloudflare Worker):</strong> the image prompt, built from the scene text, is sent to your own Worker and Cloudflare.</li>
@@ -104,7 +104,7 @@
     <li>आपके डिवाइस की गति का एक छोटा माप, जिससे समय का अनुमान लगाया जाता है।</li>
   </ul>
   <h2>क्या डाउनलोड होता है</h2>
-  <p>आवाज़ चलाने के लिए ब्राउज़र Hugging Face (huggingface.co और उसका कंटेंट नेटवर्क) से वॉइस मॉडल और आवाज़ की फ़ाइलें डाउनलोड करता है। किसी भी वेबसाइट की तरह Hugging Face उस डाउनलोड का IP पता और ब्राउज़र जानकारी देख सकता है। आपका लिखा टेक्स्ट इन अनुरोधों में कभी शामिल नहीं होता।</p>
+  <p>आवाज़ चलाने के लिए ब्राउज़र Hugging Face (huggingface.co और उसका कंटेंट नेटवर्क) से वॉइस मॉडल और आवाज़ की फ़ाइलें डाउनलोड करता है। किसी भी वेबसाइट की तरह Hugging Face उस डाउनलोड का IP पता और ब्राउज़र जानकारी देख सकता है। आपका लिखा टेक्स्ट इन अनुरोधों में कभी शामिल नहीं होता। स्पीच टू टेक्स्ट (Whisper) और ऑफ़लाइन अनुवाद के मॉडल भी इसी तरह, सिर्फ़ इन टूल के इस्तेमाल पर आते हैं; आपका ऑडियो, वीडियो और टेक्स्ट आपके डिवाइस पर ही रहता है।</p>
   <h2>हम क्या नहीं करते</h2>
   <ul>
     <li>हम एनालिटिक्स, ट्रैकिंग पिक्सेल या थर्ड-पार्टी कुकीज़ इस्तेमाल नहीं करते।</li>
@@ -114,7 +114,7 @@
   <h2>वैकल्पिक सेवाएँ जिन्हें आप खुद चालू करते हैं</h2>
   <p>कुछ टूल बाहरी सेवाएँ इस्तेमाल कर सकते हैं, पर सिर्फ़ तब जब आप सेटिंग्स में अपनी की या पता डालें। वरना उन्हें कुछ नहीं भेजा जाता। की सिर्फ़ इसी ब्राउज़र में रहती हैं और एक्सपोर्ट किए प्रोजेक्ट में कभी नहीं जातीं।</p>
   <ul>
-    <li><strong>AI Pick और AI विवरण (Google Gemini):</strong> आपकी कहानी का टेक्स्ट आपकी की के साथ Google को जाता है।</li>
+    <li><strong>AI Pick, AI विवरण और AI अनुवाद (Google Gemini):</strong> आपकी कहानी या स्क्रिप्ट का टेक्स्ट आपकी की के साथ Google को जाता है।</li>
     <li><strong>Openverse (api.openverse.org):</strong> बिना की के, सीन का छोटा खोज शब्द Openverse को भेजा जाता है और चुनी फ़ोटो उसके इमेज प्रॉक्सी से आती है।</li>
     <li><strong>Pexels और Pixabay:</strong> सीन का छोटा खोज शब्द भेजा जाता है, और आपकी चुनी फ़ोटो या क्लिप वहाँ से डाउनलोड होती है।</li>
     <li><strong>AI तस्वीरें (आपका Cloudflare Worker):</strong> सीन से बना प्रॉम्प्ट आपके अपने Worker और Cloudflare को जाता है।</li>

@@ -18,9 +18,9 @@
 <link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
-<script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/main-Cof1xrqp.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/doc-DcjIGu9i.js"></script>
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/main-B76OgSL1.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-BeGDGc9p.js"></script>
   <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DgOJOss3.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
 </head>
@@ -87,9 +87,13 @@
   <h2>Hindi And Other Languages</h2>
   <p>For Hindi and the other non-English voices, the studio loads a second, separate build of eSpeak NG compiled to WebAssembly by the Echogarden project (npm package @echogarden/espeak-ng-emscripten, version 0.3.5, GPL-3.0). It is only downloaded the first time you use one of those voices. To keep it small we ship only the language data files the site needs (Hindi, Spanish, French, Italian, Portuguese and English); the program code is unchanged. Complete source: <a href="https://github.com/echogarden-project/espeak-ng-emscripten" rel="noopener">github.com/echogarden-project/espeak-ng-emscripten</a> and <a href="https://github.com/echogarden-project/espeak-ng" rel="noopener">github.com/echogarden-project/espeak-ng</a>. The script that repackages the data is in our source and is available on request at priyatechlabs9@gmail.com.</p>
   <h2>Background Music</h2>
-  <p>Every built-in music track and sound effect is synthesised by VoiceBox Studio's own code in your browser. No samples or recordings from other people are used, so you can use the tracks in any project, commercial or not, without credit. Music you upload yourself stays your responsibility.</p>
+  <p>Every built-in music track, sound effect tag and voice effect is synthesised by VoiceBox Studio's own code in your browser. No samples or recordings from other people are used, so you can use the tracks in any project, commercial or not, without credit. Music you upload yourself stays your responsibility.</p>
   <h2>MP3 Encoding</h2>
   <p>MP3 files are encoded by lamejs, a JavaScript port of the LAME encoder, licensed under the GNU Lesser General Public License version 3. It is used unmodified and loaded as its own file only when you download an MP3, so it can be replaced with any compatible version. Source: <a href="https://github.com/shijinyu/lamejs" rel="noopener">github.com/shijinyu/lamejs</a> and <a href="https://lame.sourceforge.io" rel="noopener">lame.sourceforge.io</a>. Licence text: <a href="https://www.gnu.org/licenses/lgpl-3.0.html" rel="noopener">gnu.org/licenses/lgpl-3.0.html</a>.</p>
+  <h2>Speech To Text And Translation</h2>
+  <p>Transcribe uses OpenAI's Whisper models (whisper-base and whisper-small, MIT licence) in the ONNX conversions published by onnx-community, run with transformers.js (Apache 2.0). Offline translation uses OPUS-MT models by the University of Helsinki (Helsinki-NLP, CC-BY 4.0) in the ONNX conversions by Xenova: opus-mt-en-hi, hi-en, en-es, es-en, en-fr, fr-en, en-it, it-en, en-ROMANCE and ROMANCE-en. Credit: J&ouml;rg Tiedemann and Santhosh Thottingal, OPUS-MT, EAMT 2020. Models are downloaded from Hugging Face only when you use these tools. NLLB models are not used because their licence (CC-BY-NC) does not allow commercial use.</p>
+  <h2>Thumbnail Font And Images</h2>
+  <p>The thumbnail maker uses the Anton font (SIL Open Font Licence 1.1, via Fontsource). Photos found through Openverse carry their own Creative Commons licences; only licences that allow commercial use and changes are searched, and the title, creator, licence and link are given so you can credit them.</p>
   <h2>Apache And MIT Notices</h2>
   <p>Copies of the Apache License 2.0 and MIT licence are available at <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">apache.org/licenses/LICENSE-2.0</a> and <a href="https://opensource.org/license/mit" rel="noopener">opensource.org/license/mit</a>.</p>
 </section>
@@ -104,6 +108,10 @@
   <p>हर बिल्ट-इन म्यूज़िक ट्रैक और साउंड इफ़ेक्ट VoiceBox Studio का अपना कोड आपके ब्राउज़र में बनाता है। किसी और की रिकॉर्डिंग इस्तेमाल नहीं होती, इसलिए आप इन्हें किसी भी प्रोजेक्ट में बिना क्रेडिट इस्तेमाल कर सकते हैं।</p>
   <h2>MP3 बनाना</h2>
   <p>MP3 फ़ाइलें lamejs से बनती हैं, जो LAME एनकोडर का JavaScript रूप है और GNU Lesser General Public License वर्ज़न 3 के तहत है। यह बिना बदलाव के, अलग फ़ाइल के रूप में सिर्फ़ MP3 डाउनलोड करते समय लोड होता है। सोर्स: <a href="https://github.com/shijinyu/lamejs" rel="noopener">github.com/shijinyu/lamejs</a>।</p>
+  <h2>स्पीच टू टेक्स्ट और अनुवाद</h2>
+  <p>ट्रांसक्राइब OpenAI के Whisper मॉडल (whisper-base और whisper-small, MIT लाइसेंस) के onnx-community ONNX रूप इस्तेमाल करता है, transformers.js (Apache 2.0) से। ऑफ़लाइन अनुवाद Helsinki विश्वविद्यालय के OPUS-MT मॉडल (Helsinki-NLP, CC-BY 4.0) के Xenova ONNX रूप से होता है। ये मॉडल सिर्फ़ इन टूल के इस्तेमाल पर Hugging Face से आते हैं। NLLB मॉडल इस्तेमाल नहीं होते क्योंकि उनका लाइसेंस (CC-BY-NC) व्यावसायिक इस्तेमाल की इजाज़त नहीं देता।</p>
+  <h2>थंबनेल फ़ॉन्ट और तस्वीरें</h2>
+  <p>थंबनेल मेकर Anton फ़ॉन्ट (SIL Open Font Licence 1.1) इस्तेमाल करता है। Openverse से मिली तस्वीरों के अपने Creative Commons लाइसेंस होते हैं; सिर्फ़ व्यावसायिक इस्तेमाल और बदलाव की इजाज़त वाले लाइसेंस खोजे जाते हैं, और क्रेडिट के लिए शीर्षक, रचनाकार, लाइसेंस और लिंक दिए जाते हैं।</p>
 </section>
 </main>
 
