@@ -1,0 +1,24 @@
+# optional VoiceBox AI image proxy; deploy with: npx wrangler deploy
+name = "voicebox-flux"
+main = "flux-proxy.js"
+compatibility_date = "2026-11-01"
+
+# your Cloudflare account id (dashboard, Workers & Pages overview, right side)
+# account_id = "put-your-account-id-here"
+
+[ai]
+binding = "AI"
+
+# a free KV namespace that counts images per day; create it with:
+# npx wrangler kv namespace create CAP   then paste the id below
+[[kv_namespaces]]
+binding = "CAP"
+id = "put-your-kv-namespace-id-here"
+
+[vars]
+# only these sites may call the worker (comma separated, no trailing slash)
+ALLOWED_ORIGINS = "https://priya4042.github.io,http://localhost:5178,http://localhost:4178"
+# images allowed per day across all callers
+DAILY_CAP = "100"
+
+# SHARED_TOKEN is a secret, never put it here: npx wrangler secret put SHARED_TOKEN

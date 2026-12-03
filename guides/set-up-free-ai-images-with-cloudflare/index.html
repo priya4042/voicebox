@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob: https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Set Up Free AI Images With Cloudflare Workers AI</title>
+<meta name="description" content="Deploy a small Cloudflare Worker to create free AI images for Story To Video: tokens, secrets, deploy, daily cap, costs and tips for realistic prompts.">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Set Up Free AI Images With Cloudflare Workers AI">
+<meta property="og:description" content="Deploy a small Cloudflare Worker to create free AI images for Story To Video: tokens, secrets, deploy, daily cap, costs and tips for realistic prompts.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://priya4042.github.io/voicebox/guides/set-up-free-ai-images-with-cloudflare/">
+<meta property="og:image" content="https://priya4042.github.io/voicebox/og/guide-set-up-free-ai-images-with-cloudflare.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/guides/set-up-free-ai-images-with-cloudflare/">
+
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Set Up Free AI Images With Cloudflare","description":"Deploy a small Cloudflare Worker to create free AI images for Story To Video: tokens, secrets, deploy, daily cap, costs and tips for realistic prompts.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"en","mainEntityOfPage":"https://priya4042.github.io/voicebox/guides/set-up-free-ai-images-with-cloudflare/","image":"https://priya4042.github.io/voicebox/og/guide-set-up-free-ai-images-with-cloudflare.png","author":{"@type":"Organization","name":"Priya Tech Labs"},"publisher":{"@type":"Organization","name":"VoiceBox Studio"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Studio","item":"https://priya4042.github.io/voicebox/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://priya4042.github.io/voicebox/guides/"},{"@type":"ListItem","position":3,"name":"Set Up Free AI Images With Cloudflare","item":"https://priya4042.github.io/voicebox/guides/set-up-free-ai-images-with-cloudflare/"}]}</script>
+  <script type="module" crossorigin src="/voicebox/assets/main-B7PW_sMw.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-BSbPO7O8.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
+</head>
+<body data-page="guides">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/guides/" data-nav="guides" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc article">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/voicebox/">Studio</a><span>/</span><a href="/voicebox/guides/">Guides</a><span>/</span><span>Set Up Free AI Images With Cloudflare</span></nav>
+<header class="art-hero">
+  <h1>Set Up Free AI Images With Cloudflare</h1>
+  <p class="art-meta"><span>Updated <time datetime="2026-12-03">3 December 2026</time></span><span>5 Min Read</span></p>
+</header>
+<article class="art-body">
+<p>Stock photos cover a lot, but some stories need scenes that no photographer has shot: a village at the edge of a desert at dusk, a lighthouse keeper on a particular kind of stairway. Story To Video can create these with AI images from your own free Cloudflare account, using the Flux Schnell model. Setup takes about fifteen minutes and a little command-line work. This guide goes through it step by step.</p>
+
+<h2>Why You Need A Small Worker</h2>
+<p>You might expect VoiceBox Studio to call Cloudflare directly. It cannot, for two reasons:</p>
+<ul>
+<li><strong>CORS:</strong> browsers block a web page from calling the Cloudflare API directly. That protection is built into every browser.</li>
+<li><strong>Your token would be exposed:</strong> calling the API needs a secret token. Putting it inside a web page would make it readable by anyone who opens the page's code.</li>
+</ul>
+<p>The answer is a tiny Cloudflare Worker that you deploy to your own account. The browser talks to your Worker, and your Worker talks to Cloudflare's AI through a built-in connection called a binding, so there is no API token to create, copy or leak. VoiceBox Studio publishes the three small files you need.</p>
+
+<h2>What You Need</h2>
+<ul>
+<li>A free Cloudflare account.</li>
+<li>Node.js installed on your computer (the LTS version from nodejs.org).</li>
+<li>The three Worker files, downloaded into one new folder on your computer: <a href="../../worker/flux-proxy.js">flux-proxy.js</a>, <a href="../../worker/wrangler.toml">wrangler.toml</a> and <a href="../../worker/README.txt">the README</a>. Settings in the studio links to them too.</li>
+</ul>
+
+
+
+<h2>Step 1: Create A Cloudflare Account</h2>
+<p>Sign up at cloudflare.com and verify your email address. You do not need a domain or a paid plan.</p>
+
+<h2>Step 2: Copy Your Account ID</h2>
+<p>In the Cloudflare dashboard, open <strong>Workers &amp; Pages</strong>. Your <strong>Account ID</strong> is shown on the right side of the overview. Copy it; you will paste it into <code>wrangler.toml</code> in Step 6. You do not need to create any API token.</p>
+
+<h2>Step 3: Install Node.js And Open The Worker Folder</h2>
+<p>Install Node.js, then open a terminal (Command Prompt, PowerShell or Terminal) in the <code>worker/</code> folder. Every command below runs from there.</p>
+
+<h2>Step 4: Log In With Wrangler</h2>
+<p>Wrangler is Cloudflare's tool for deploying Workers. You do not need to install it separately:</p>
+<p><code>npx wrangler login</code></p>
+<p>A browser window opens and asks you to allow access to your Cloudflare account. Approve it and return to the terminal.</p>
+
+<h2>Step 5: Create The Counter And Your Password</h2>
+<p>The Worker counts images per day in a small free storage space called a KV namespace. Create it with:</p>
+<p><code>npx wrangler kv namespace create CAP</code></p>
+<p>Wrangler prints an <code>id</code>. Keep it for Step 6. Next, set a shared password that VoiceBox will send with each request so only you can use your Worker:</p>
+<p><code>npx wrangler secret put SHARED_TOKEN</code></p>
+<p>Invent this one yourself: a long random password of 30 characters or more. Secrets are stored by Cloudflare, not in any file. Save a copy, because you will paste it into VoiceBox in Step 8.</p>
+
+<h2>Step 6: Edit wrangler.toml</h2>
+<p>Open <code>wrangler.toml</code> in any text editor. Remove the <code>#</code> in front of <code>account_id</code> and paste your Account ID between the quotes, then paste the KV <code>id</code> from Step 5 where it says <code>put-your-kv-namespace-id-here</code>. If you will use VoiceBox from your own domain later, add it to <code>ALLOWED_ORIGINS</code>. Save the file.</p>
+
+<h2>Step 7: Deploy</h2>
+<p><code>npx wrangler deploy</code></p>
+<p>When it finishes, Wrangler prints your Worker's address. It ends with <code>workers.dev</code>. Copy it.</p>
+
+<h2>Step 8: Connect VoiceBox Studio</h2>
+<ol>
+<li>Open the <a href="/voicebox/">studio</a> and go to <strong>Settings &gt; AI Images</strong>.</li>
+<li>Paste your Worker URL.</li>
+<li>Paste the SHARED_TOKEN password you invented.</li>
+<li>Open Story To Video and choose AI images for a scene to test it.</li>
+</ol>
+
+<h2>How The Worker Protects You</h2>
+<ul>
+<li>It only accepts requests coming from the VoiceBox site.</li>
+<li>It checks the shared token on every request and rejects anything without it.</li>
+<li>It stops after a daily cap, 100 images by default. To change it, edit <code>DAILY_CAP</code> in <code>wrangler.toml</code> and run <code>npx wrangler deploy</code> again.</li>
+</ul>
+<p>There is no Cloudflare API token at all: the Worker reaches the AI model through its binding, and your shared password is stored by Cloudflare as a secret.</p>
+
+<h2>What It Costs</h2>
+<p>Workers AI includes a free daily allowance, measured in units Cloudflare calls neurons. Each Flux Schnell image uses part of that allowance. Once the free allowance is used up for the day, further requests may fail until it resets, and on a paid plan usage beyond the allowance may be charged. Cloudflare's pricing can change, so check the Workers AI usage in your dashboard after your first few videos to see how many images your allowance covers in practice. The daily cap in the Worker is a second safety net.</p>
+
+<h2>Writing Prompts That Look Realistic</h2>
+<p>The prompt is the description the model draws from, so the words you give it matter. A few habits make results more natural:</p>
+<ul>
+<li>Name the style: <strong>Realistic Photo</strong>, <strong>Cinematic Lighting</strong>, <strong>35mm</strong>, <strong>Natural Colors</strong>.</li>
+<li>Describe the place in concrete terms: "a narrow stone street in an old hill town".</li>
+<li>Give the time of day and light: "early morning, soft mist, low golden sun".</li>
+<li>Keep one subject per image. Prompts with many people and actions tend to come out muddled.</li>
+</ul>
+<p>An example: <code>Realistic photo, an old lighthouse on a rocky coast at dusk, stormy sky, cinematic lighting, 35mm, natural colors</code>.</p>
+
+<h2>An Honest Note About Characters</h2>
+<p>AI images are generated fresh each time, so the same character can look different from one scene to the next. The <strong>Keep Character Look</strong> helper repeats your character description in every prompt, for example "a tall woman in her forties with short grey hair and a red raincoat", which keeps clothing and general appearance closer. Faces can still vary. Wide shots, silhouettes, shots from behind and scenes that focus on places rather than faces hide this well. Mixing AI scenes with stock photos or your own pictures also helps.</p>
+<p>Prefer stock photos? See <a href="/voicebox/guides/get-free-pexels-and-pixabay-keys/">get free Pexels and Pixabay API keys</a>.</p>
+
+</article>
+<aside class="cta-band"><div><strong>Try It In The Studio</strong><span>Free, no sign-up, runs in your browser.</span></div><a class="btn btn-signal btn-cta" href="/voicebox/?preset=story-video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Start Now</span></a></aside>
+
+<section class="uc-related"><h2>Keep Reading</h2><ul class="card-grid"><li><a class="g-card" href="/voicebox/guides/get-free-pexels-and-pixabay-keys/"><span class="g-tag">Pexels</span><strong>Get Free Pexels And Pixabay API Keys</strong><span class="g-desc">Step-by-step: get free Pexels and Pixabay API keys, add them to VoiceBox Studio, and follow the rate limits, attribution and licence rules for stock images.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li><li><a class="g-card" href="/voicebox/guides/promote-your-long-youtube-video-with-shorts/"><span class="g-tag">Shorts</span><strong>How To Promote Your Long YouTube Video With Shorts</strong><span class="g-desc">Turn your long story video into 3 to 5 shorts that tease without spoiling: picking strong moments, hook lines, calls to action, captions and posting order.</span><span class="g-more">Read Guide <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li></ul></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
+      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
+      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>

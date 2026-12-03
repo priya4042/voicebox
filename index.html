@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob: https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>VoiceBox Studio – Free Text To Speech In Your Browser</title>
 <meta name="description" content="Free text to speech with 41 natural voices in English, Hindi, Spanish, French, Italian and Portuguese, plus subtitles, music and video. Runs fully in your browser, so your text never leaves your device. Download WAV or MP3, no sign-up.">
@@ -20,11 +20,11 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/index-Csd4s7Tp.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-D298DXRS.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-B34vJ6Ep.js">
+  <script type="module" crossorigin src="/voicebox/assets/index-DRFz5lLT.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-B7PW_sMw.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-DkmxUfFj.js">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-Chpawsn5.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-DkN0d8aE.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/index-BmvGMUfH.css">
 </head>
 <body data-page="studio">
@@ -73,6 +73,7 @@
     <button type="button" class="tool-chip" id="saveProjectBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6"/></svg><span data-i18n="tools.save">Save Project</span></button>
     <button type="button" class="tool-chip" id="pronBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M8.5 4v2M6 6c0 4 3 7 6 8M11 6c0 3-3 7-7 8M13 20l4-9 4 9M14.5 17h5"/></svg><span data-i18n="tools.pron">Pronunciation</span></button>
     <button type="button" class="tool-chip is-new" id="shortsBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 9.5l3 2.5-3 2.5z"/></svg><span data-i18n="tools.shorts">Make Shorts</span></button>
+    <button type="button" class="tool-chip is-new" id="scenesBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 15l5-4 4 3 3-2 6 5"/><circle cx="15.5" cy="9" r="1.5"/></svg><span data-i18n="tools.scenes">Story To Video</span></button>
     <button type="button" class="tool-chip" id="batchBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span data-i18n="tools.batch">Batch Mode</span></button>
     <button type="button" class="tool-chip" id="settingsBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span data-i18n="tools.settings">Settings</span></button>
   </nav>
