@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://api.openverse.org https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai https://api.openverse.org https://www.googleapis.com https://accounts.google.com https://oauth2.googleapis.com; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://api.openverse.org https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai https://api.openverse.org https://www.googleapis.com https://youtubeanalytics.googleapis.com https://accounts.google.com https://oauth2.googleapis.com; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Upload To YouTube – VoiceBox Studio</title>
 <meta name="description" content="Upload your VoiceBox Studio video, thumbnail, captions and Shorts to your own YouTube channel, and plan when they go live.">
@@ -16,14 +16,15 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/youtube-CYpm-o88.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BdZhz22i.js">
+  <script type="module" crossorigin src="/voicebox/assets/youtube-BTsgq3Fd.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-B9KqpZas.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/abtest-DwZWbd3s.js">
   <link rel="modulepreload" crossorigin href="/voicebox/assets/keys-D3f3vwsK.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/chapters-m75IaMDm.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/ytpkg-CrTxLNHg.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/chapters-D-G3bH5h.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/ytpkg-YDk8rm9G.js">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DjwEdqDQ.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/keys-C4kuk82F.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/youtube-B6zTcCHS.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/youtube-Y6M1R1si.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/editor-Cs8M3YIL.css">
 </head>
 <body data-page="youtube">
@@ -110,6 +111,13 @@
   </div>
   <div class="yu-cal" id="yuCal" role="grid"></div>
   <div class="tool-row"><button type="button" class="btn btn-ghost" id="yuIcs" data-i18n="yu.ics">Download Calendar (.ics)</button><button type="button" class="btn btn-cue" id="yuSchedAll" data-i18n="yu.schedAll">Schedule Everything On YouTube</button></div>
+</section>
+
+<section class="yu-card" aria-labelledby="yuH5">
+  <h2 id="yuH5"><span class="yu-n">5</span><span data-i18n="ys.title">Channel Stats</span></h2>
+  <p class="hint" data-i18n="ys.intro">Views, watch time, subscribers gained per video, your top Shorts and how many viewers your Shorts send to the full video. Opening Stats asks Google for read-only access to your channel and its analytics; the token stays in this tab only.</p>
+  <div class="tool-row"><button type="button" class="btn btn-cue" id="ysOpen" data-i18n="ys.open">Open Stats</button></div>
+  <div class="ys-body" id="ysBody" aria-live="polite"></div>
 </section>
 </main>
 

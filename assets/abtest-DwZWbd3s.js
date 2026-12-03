@@ -1,0 +1,1 @@
+const r="vb.thumbAB";function a(){try{const t=JSON.parse(localStorage.getItem(r)??"[]");return Array.isArray(t)?t:[]}catch{return[]}}function e(t){try{localStorage.setItem(r,JSON.stringify(t.slice(-30)))}catch{}}export{a,e as s};
