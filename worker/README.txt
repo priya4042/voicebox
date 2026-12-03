@@ -9,7 +9,11 @@ The Worker:
 - answers only requests from the origins in `ALLOWED_ORIGINS`;
 - needs a shared token (`SHARED_TOKEN` secret) sent as `Authorization: Bearer <token>`;
 - stops after `DAILY_CAP` images per day (counted in a KV namespace);
-- uses the Workers AI binding, so no API token is stored anywhere.
+- uses the Workers AI binding, so no API token is stored anywhere;
+- sends only `prompt` and `steps` to the model. Flux Schnell on Workers AI does not accept `width` or `height`
+  (it fails with "AiError 5006: Additional or unevaluated properties"), so every image is **1024x1024 square**.
+  VoiceBox crops it to 16:9 or 9:16 with a slow pan and zoom;
+- answers `502` with a JSON error when the model call fails, `429` once the daily cap is reached and `401` for a wrong token.
 
 ## Deploy
 

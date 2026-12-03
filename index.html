@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob: https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob: https://api.openverse.org https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai https://api.openverse.org; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>VoiceBox Studio – Free Text To Speech In Your Browser</title>
 <meta name="description" content="Free text to speech with 41 natural voices in English, Hindi, Spanish, French, Italian and Portuguese, plus subtitles, music and video. Runs fully in your browser, so your text never leaves your device. Download WAV or MP3, no sign-up.">
@@ -19,12 +19,12 @@
 <link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
-<script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/index-DRFz5lLT.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-B7PW_sMw.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-DkmxUfFj.js">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-D8e8tkz1.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-DkN0d8aE.css">
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/index-DmjWR1b9.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BzsXzc0I.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/projects-DpBcpFIr.js">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DgOJOss3.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/projects-QqCmhDWk.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/index-BmvGMUfH.css">
 </head>
 <body data-page="studio">
@@ -43,6 +43,7 @@
       <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
     </nav>
     <div class="head-tools">
+      <a class="app-badge" href="https://priya4042.github.io/apps/voicebox.html" data-i18n-title="footer.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9.5h10v7.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 17zM7 8.5a5 5 0 0 1 10 0zM9.5 6.2L8.3 4.5M14.5 6.2l1.2-1.7M5 10v5M19 10v5M10 18.5v2M14 18.5v2"/><circle cx="10" cy="6.9" r=".5"/><circle cx="14" cy="6.9" r=".5"/></svg><span data-i18n="nav.android">Android App</span></a>
       <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
         <button type="button" data-lang-btn="en" lang="en">EN</button>
         <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
@@ -74,6 +75,7 @@
     <button type="button" class="tool-chip" id="pronBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M8.5 4v2M6 6c0 4 3 7 6 8M11 6c0 3-3 7-7 8M13 20l4-9 4 9M14.5 17h5"/></svg><span data-i18n="tools.pron">Pronunciation</span></button>
     <button type="button" class="tool-chip is-new" id="shortsBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 9.5l3 2.5-3 2.5z"/></svg><span data-i18n="tools.shorts">Make Shorts</span></button>
     <button type="button" class="tool-chip is-new" id="scenesBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 15l5-4 4 3 3-2 6 5"/><circle cx="15.5" cy="9" r="1.5"/></svg><span data-i18n="tools.scenes">Story To Video</span></button>
+    <button type="button" class="tool-chip is-new" id="mixerBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16"/><circle cx="5" cy="14" r="2.2"/><circle cx="12" cy="8" r="2.2"/><circle cx="19" cy="15" r="2.2"/></svg><span data-i18n="mx.tool">Create Your Own Voice</span></button>
     <button type="button" class="tool-chip" id="batchBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span data-i18n="tools.batch">Batch Mode</span></button>
     <button type="button" class="tool-chip" id="settingsBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span data-i18n="tools.settings">Settings</span></button>
   </nav>
@@ -151,6 +153,9 @@
               <label class="switch switch-sm"><input type="checkbox" id="cleanEmoji" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.emoji">Remove Emoji</span></label>
               <label class="switch switch-sm"><input type="checkbox" id="cleanLinks" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.links">Remove Links</span></label>
               <label class="switch switch-sm"><input type="checkbox" id="cleanSymbols" checked><span class="track" aria-hidden="true"></span><span data-i18n="clean.symbols">Read Symbols Like &amp; And %</span></label>
+              <label class="switch switch-sm"><input type="checkbox" id="storyMeta" checked><span class="track" aria-hidden="true"></span><span data-i18n="story.meta">Skip Title And Info Lines (Genre, Narration...)</span></label>
+              <label class="switch switch-sm"><input type="checkbox" id="storyHeadings" checked><span class="track" aria-hidden="true"></span><span data-i18n="story.headings">Read Chapter Headings With A Pause</span></label>
+              <label class="switch switch-sm"><input type="checkbox" id="storyTitle"><span class="track" aria-hidden="true"></span><span data-i18n="story.title">Read The Story Title At The Start</span></label>
               <p class="hint" data-i18n="clean.linksOff">When off, links are read as the word "link".</p>
               <p class="hint" data-i18n="clean.optionsHint">Markdown marks are removed.</p>
             </div>
@@ -388,12 +393,13 @@
       <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
       <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
       <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <a href="https://priya4042.github.io/apps/voicebox.html" data-i18n="footer.android">Get The Android App</a>
       <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
     </nav>
     <p class="foot-copy">© 2026 VoiceBox Studio</p>
   </div>
 </footer>
-<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+<div class="toasts" id="toasts" popover="manual" aria-live="polite" aria-atomic="false"></div>
 
 </body>
 </html>

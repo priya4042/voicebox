@@ -35,8 +35,8 @@ export function checkRequest(request, env, usedToday) {
 
 export function cleanBody(body) {
   const prompt = String(body?.prompt ?? '').slice(0, 2000).trim();
-  const clamp = (v, d) => Math.min(1440, Math.max(256, Math.round((Number(v) || d) / 16) * 16));
-  return { prompt, width: clamp(body?.width, 1024), height: clamp(body?.height, 1024) };
+  // Flux Schnell on Workers AI takes only prompt and steps; images are always 1024x1024
+  return { prompt };
 }
 
 const today = () => new Date().toISOString().slice(0, 10);
@@ -59,8 +59,13 @@ export default {
     }
     if (!body.prompt) return new Response(JSON.stringify({ error: 'empty prompt' }), { status: 400, headers: { 'Content-Type': 'application/json', ...corsHeaders(origin) } });
     await env.CAP?.put(key, String(used + 1), { expirationTtl: 3 * 86400 });
-    const out = await env.AI.run(MODEL, { prompt: body.prompt, steps: 4, width: body.width, height: body.height });
-    const bin = Uint8Array.from(atob(out.image), (c) => c.charCodeAt(0));
+    let bin;
+    try {
+      const out = await env.AI.run(MODEL, { prompt: body.prompt, steps: 4 });
+      bin = Uint8Array.from(atob(out.image), (c) => c.charCodeAt(0));
+    } catch (err) {
+      return new Response(JSON.stringify({ error: 'ai failed', detail: String(err?.message ?? err).slice(0, 200) }), { status: 502, headers: { 'Content-Type': 'application/json', ...corsHeaders(origin) } });
+    }
     return new Response(bin, { headers: { 'Content-Type': 'image/jpeg', 'Cache-Control': 'no-store', ...corsHeaders(origin) } });
   },
 };
