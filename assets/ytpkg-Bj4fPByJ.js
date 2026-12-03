@@ -1,4 +1,4 @@
-import{k as A}from"./chapters-BM_u_clX.js";const r={title:100,description:5e3,tags:500,hashtags:15};function f(t){return t.replace(/[<>]/g,"").replace(/[ \t]+/g," ")}function p(t){return new TextEncoder().encode(t).length}function $(t){const e=f(t).replace(/\s+/g," ").trim();if([...e].length<=r.title)return e||"Untitled";const s=[...e].slice(0,r.title).join(""),i=s.lastIndexOf(" ");return(i>60?s.slice(0,i):s).replace(/[\s,;:.!?-]+$/,"")}function g(t){let e=f(t).replace(/\r\n?/g,`
+import{h as A}from"./chapters-BcpSsh7q.js";const r={title:100,description:5e3,tags:500,hashtags:15};function f(t){return t.replace(/[<>]/g,"").replace(/[ \t]+/g," ")}function p(t){return new TextEncoder().encode(t).length}function $(t){const e=f(t).replace(/\s+/g," ").trim();if([...e].length<=r.title)return e||"Untitled";const s=[...e].slice(0,r.title).join(""),i=s.lastIndexOf(" ");return(i>60?s.slice(0,i):s).replace(/[\s,;:.!?-]+$/,"")}function g(t){let e=f(t).replace(/\r\n?/g,`
 `).trim();if(p(e)<=r.description)return e;const s=e.split(`
 `);for(;s.length>1&&p(s.join(`
 `))>r.description;)s.pop();for(e=s.join(`
@@ -11,4 +11,4 @@ ${A(t.chapters)}`),t.credits.trim()&&i.push(t.credits.trim());const n=[t.aiVoice
 `)+`\r
 `}const O=[["24","Entertainment"],["22","People & Blogs"],["1","Film & Animation"],["27","Education"],["10","Music"]];function x(t,e){const s={snippet:{title:$(t.title),description:g(t.description),tags:T(t.tags),categoryId:e.categoryId},status:{privacyStatus:e.publishAt?"private":e.privacy,selfDeclaredMadeForKids:!1,containsSyntheticMedia:e.synthetic,embeddable:!0}};return e.language&&(s.snippet.defaultLanguage=e.language,s.snippet.defaultAudioLanguage=e.language),e.publishAt&&(s.status.publishAt=y(e.publishAt)),s}function j(t){if(/#shorts\b/i.test(t.title)||/#shorts\b/i.test(t.description))return t;const e=[...t.title].length+8<=r.title?`${t.title} #shorts`:t.title;return{...t,title:e,description:e===t.title?g(`${t.description}
 
-#shorts`):t.description}}const k="ytpkg";export{O as C,r as L,k as P,g as a,$ as b,M as c,w as d,b as e,T as f,R as i,L as l,P as p,j as s,E as t,p as u,x as v,C as y};
+#shorts`):t.description}}const G="ytpkg";export{O as C,r as L,G as P,g as a,$ as b,M as c,w as d,b as e,T as f,R as i,L as l,P as p,j as s,E as t,p as u,x as v,C as y};
