@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https://api.openverse.org https://images.pexels.com https://cdn.pixabay.com https://pixabay.com https://image.pollinations.ai; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://generativelanguage.googleapis.com https://api.pexels.com https://images.pexels.com https://videos.pexels.com https://pixabay.com https://cdn.pixabay.com https://*.workers.dev https://image.pollinations.ai https://api.openverse.org https://www.googleapis.com https://youtubeanalytics.googleapis.com https://accounts.google.com https://oauth2.googleapis.com; media-src 'self' blob: https://videos.pexels.com https://cdn.pixabay.com; worker-src 'self' blob:; manifest-src 'self'; frame-src https://accounts.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Check My Device – VoiceBox Studio</title>
+<meta name="description" content="A self-test of your browser for VoiceBox Studio: WebGPU, threads, storage, model download, a one-sentence voice test and a report to copy.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1626" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EEF2F8" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://priya4042.github.io/voicebox/check/">
+<link rel="icon" href="/voicebox/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/voicebox/icons/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
+<link rel="manifest" href="/voicebox/manifest.webmanifest">
+<script src="/voicebox/theme-init.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/check-GitkOUDK.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/main-BF-m8Sbp.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/engine-B0rBXmMx.js">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-CTZBBTVE.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/features-CUxk4xiX.css">
+</head>
+<body data-page="check">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip To Content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/voicebox/" aria-label="VoiceBox Studio">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC861"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient></defs><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)" class="bm-bars"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <span class="brand-name">VoiceBox<span class="brand-sub">Studio</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/voicebox/" data-nav="studio" data-i18n="nav.studio">Studio</a>
+      <a href="/voicebox/how-it-works/" data-nav="how" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/guides/" data-nav="guides" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/faq/" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/projects/" data-nav="projects" data-i18n="nav.projects">Projects</a>
+    </nav>
+    <div class="head-tools">
+      <a class="app-badge" href="https://priya4042.github.io/apps/voicebox.html" data-i18n-title="footer.android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9.5h10v7.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 17zM7 8.5a5 5 0 0 1 10 0zM9.5 6.2L8.3 4.5M14.5 6.2l1.2-1.7M5 10v5M19 10v5M10 18.5v2M14 18.5v2"/><circle cx="10" cy="6.9" r=".5"/><circle cx="14" cy="6.9" r=".5"/></svg><span data-i18n="nav.android">Android App</span></a>
+      <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
+        <button type="button" data-lang-btn="en" lang="en">EN</button>
+        <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap doc check-page">
+<header class="doc-hero">
+  <h1 data-i18n="ck.title">Check My Device</h1>
+  <p data-i18n="ck.sub">A quick self-test of this browser. If something in VoiceBox does not work, run it and send the report.</p>
+</header>
+<section class="ck-card">
+  <div class="tool-row"><button type="button" class="btn btn-signal" id="ckRun" data-i18n="ck.run">Run The Check</button><button type="button" class="btn btn-cue" id="ckVoice" data-i18n="ck.voice">Run The Voice Test</button><button type="button" class="btn btn-ghost" id="ckCopy" data-i18n="ck.copy">Copy Report</button></div>
+  <ol class="ck-list" id="ckList" aria-live="polite"></ol>
+  <pre class="ck-report" id="ckReport" hidden></pre>
+</section>
+<section class="ck-card">
+  <h2 data-i18n="ck.fixTitle">If Something Failed</h2>
+  <div class="tool-row"><button type="button" class="btn btn-ghost btn-sm" id="ckCompat"></button><button type="button" class="btn btn-ghost btn-sm" id="ckReset" data-i18n="gd.reset">Reset App Data</button></div>
+  <ul class="ck-tips">
+    <li data-i18n="ck.tip1">Use an up-to-date Chrome, Edge, Firefox or Safari. Chrome and Edge 113 or newer can use the graphics card for faster voices.</li>
+    <li data-i18n="ck.tip2">Compatibility Mode uses the slower CPU engine with one thread and no special headers. It works on almost every computer.</li>
+    <li data-i18n="ck.tip3">If the model cannot be downloaded, an ad blocker or network may be blocking huggingface.co. VoiceBox then downloads its own copy from this site.</li>
+    <li data-i18n="ck.tip4">The voice model needs about 100 MB of free storage once. Private windows may not keep it.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+      <div>
+        <strong>VoiceBox Studio</strong>
+        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
+      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
+      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
+      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
+      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
+      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
+      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
+      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
+      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
+      <a href="/voicebox/check/" data-i18n="footer.check">Check My Device</a>
+      <a href="https://priya4042.github.io/apps/voicebox.html" data-i18n="footer.android">Get The Android App</a>
+      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    </nav>
+    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+  </div>
+</footer>
+<div class="toasts" id="toasts" popover="manual" aria-live="polite" aria-atomic="false"></div>
+
+</body>
+</html>
