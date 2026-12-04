@@ -19,9 +19,9 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/theme-CaaHruud.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/doc-BRaFw1iH.js"></script>
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/theme-BEOFwdqw.css">
+  <script type="module" crossorigin src="/voicebox/assets/theme-DvO6vdJV.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-Ds8iQjRw.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/theme-D-8Z-CPX.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-DulBHoSc.css">
 </head>
 <body data-page="terms">
@@ -105,32 +105,66 @@
 </main>
 
 <footer class="site-foot">
-  <div class="wrap foot-row">
+  <div class="foot-stage" aria-hidden="true"><span class="foot-wave"></span></div>
+  <div class="wrap foot-grid">
     <div class="foot-brand">
-      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
-      <div>
-        <strong>VoiceBox Studio</strong>
-        <p data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      <a class="foot-logo" href="/voicebox/" aria-label="VoiceBox Studio">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path class="bm-box" d="M15 5h34a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H26l-11.5 7.6a1 1 0 0 1-1.5-.8V52.8A10 10 0 0 1 5 43V15A10 10 0 0 1 15 5z"/><g fill="url(#bm)"><rect x="14.5" y="24" width="5" height="10" rx="2.5"/><rect x="22.5" y="17" width="5" height="24" rx="2.5"/><rect x="30.5" y="11" width="5" height="36" rx="2.5"/><rect x="38.5" y="19" width="5" height="20" rx="2.5"/><rect x="46.5" y="25" width="5" height="8" rx="2.5"/></g></svg>
+        <span class="foot-name">VoiceBox <em>Studio</em></span>
+      </a>
+      <p class="foot-tag" data-i18n="footer.tag">Free text to speech that runs on your own device.</p>
+      <div class="foot-ctas">
+        <a class="foot-pill" href="https://priya4042.github.io/apps/voicebox.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9.5h10v7.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 17zM7 8.5a5 5 0 0 1 10 0zM9.5 6.2L8.3 4.5M14.5 6.2l1.2-1.7M5 10v5M19 10v5M10 18.5v2M14 18.5v2"/></svg><span data-i18n="footer.android">Get The Android App</span><svg class="foot-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <button type="button" class="foot-pill" id="installBtn" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="footer.install">Install App</span></button>
       </div>
     </div>
-    <nav class="foot-nav" aria-label="Footer">
-      <a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a>
-      <a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a>
-      <a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a>
-      <a href="/voicebox/about/" data-i18n="nav.about">About</a>
-      <a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a>
-      <a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a>
-      <a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a>
-      <a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a>
-      <a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a>
-      <a href="/voicebox/check/" data-i18n="footer.check">Check My Device</a>
-      <a href="https://priya4042.github.io/apps/voicebox.html" data-i18n="footer.android">Get The Android App</a>
-      <button type="button" class="link-btn" id="installBtn" hidden data-i18n="footer.install">Install App</button>
+    <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-col">
+        <h2 class="foot-h" data-i18n="footer.colTools">Studio Tools</h2>
+        <ul>
+          <li><a href="/voicebox/" data-i18n="nav.studio">Studio</a></li>
+          <li><a href="/voicebox/projects/" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="/voicebox/library/" data-i18n="il.title">Image Library</a></li>
+          <li><a href="/voicebox/youtube/" data-i18n="yu.title">Upload To YouTube</a></li>
+          <li><a href="/voicebox/check/" data-i18n="footer.check">Check My Device</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2 class="foot-h" data-i18n="footer.colHelp">Help And Library</h2>
+        <ul>
+          <li><a href="/voicebox/how-it-works/" data-i18n="nav.how">How It Works</a></li>
+          <li><a href="/voicebox/guides/" data-i18n="nav.guides">Guides</a></li>
+          <li><a href="/voicebox/use/" data-i18n="nav.use">Use Cases</a></li>
+          <li><a href="/voicebox/faq/" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2 class="foot-h" data-i18n="footer.colLegal">About And Legal</h2>
+        <ul>
+          <li><a href="/voicebox/about/" data-i18n="nav.about">About</a></li>
+          <li><a href="/voicebox/contact/" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="/voicebox/privacy/" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="/voicebox/terms/" data-i18n="footer.terms">Terms</a></li>
+          <li><a href="/voicebox/licences/" data-i18n="footer.licences">Licences</a></li>
+        </ul>
+      </div>
     </nav>
-    <p class="foot-copy">© 2026 VoiceBox Studio</p>
+    <div class="foot-base">
+      <p class="foot-copy"><span>© <span id="footYear">2026</span> VoiceBox Studio</span><span class="foot-dot" aria-hidden="true"></span><span data-i18n="footer.made">Made In India By Priya Tech Labs</span></p>
+      <div class="foot-prefs">
+        <div class="foot-seg" role="group" data-i18n-aria="nav.lang">
+          <button type="button" data-lang-btn="en" lang="en">English</button>
+          <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+        </div>
+        <div class="foot-seg" role="group" data-i18n-aria="footer.theme">
+          <button type="button" data-theme-set="light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><span data-i18n="footer.light">Light</span></button>
+          <button type="button" data-theme-set="dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg><span data-i18n="footer.dark">Dark</span></button>
+        </div>
+        <a class="foot-top" href="#main"><span data-i18n="footer.top">Back To Top</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg></a>
+      </div>
+    </div>
   </div>
 </footer>
-<div class="toasts" id="toasts" popover="manual" aria-live="polite" aria-atomic="false"></div>
 
 </body>
 </html>
