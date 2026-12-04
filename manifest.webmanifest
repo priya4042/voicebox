@@ -7,8 +7,8 @@
   "scope": "/voicebox/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0E1626",
-  "theme_color": "#0E1626",
+  "background_color": "#0C0A12",
+  "theme_color": "#0C0A12",
   "categories": ["productivity", "utilities", "education"],
   "icons": [
     { "src": "icons/icon-48.png", "sizes": "48x48", "type": "image/png" },
