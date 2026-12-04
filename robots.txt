@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /voicebox/projects/
+Disallow: /voicebox/library/
 
 Sitemap: https://priya4042.github.io/voicebox/sitemap.xml

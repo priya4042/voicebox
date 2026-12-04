@@ -1,0 +1,1 @@
+import{b as r}from"./main-CtRjV7UC.js";/* empty css                 */import{L as t}from"./imagelib-ui-CSIoCCnj.js";import"./imagelib-DaDovgyl.js";import"./upload-ui-CzMrGVUM.js";import"./download-CysQv69M.js";r();const o=new t;document.getElementById("libRoot").appendChild(o.el);o.render();
