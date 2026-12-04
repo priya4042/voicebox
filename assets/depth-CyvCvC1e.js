@@ -1,4 +1,4 @@
-import{a as y,k as b}from"./keys-D3f3vwsK.js";import{S as A,y as R}from"./index-DKK4Nbe_.js";import"./main-B9KqpZas.js";import"./ai-errors-DfbVceEL.js";import"./chapters-D-G3bH5h.js";const _=`#version 300 es
+import{a as y,k as b}from"./keys-D3f3vwsK.js";import{S as A,y as R}from"./index-D6GGECnV.js";import"./main-D1BjdUS0.js";import"./ai-errors-B8OSH8p6.js";import"./chapters-A61w8HZP.js";const _=`#version 300 es
 in vec2 p;
 out vec2 v;
 void main() { v = p * 0.5 + 0.5; v.y = 1.0 - v.y; gl_Position = vec4(p, 0.0, 1.0); }`,P=`#version 300 es
