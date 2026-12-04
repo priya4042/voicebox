@@ -19,9 +19,9 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/main-BSb0yJA1.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/doc-EHrxxN9p.js"></script>
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DmCVu96D.css">
+  <script type="module" crossorigin src="/voicebox/assets/main-C8TqXwbN.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-BGw9l1hr.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-T73hK35f.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
 </head>
 <body data-page="contact">
@@ -44,6 +44,15 @@
       <div class="lang-switch" role="group" data-i18n-aria="nav.lang">
         <button type="button" data-lang-btn="en" lang="en">EN</button>
         <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
+      </div>
+      <div class="help-wrap">
+        <button type="button" class="icon-btn help-btn" id="helpBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="helpMenu" data-i18n-aria="help.menu" data-i18n-title="help.btn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button>
+        <div class="help-menu" id="helpMenu" role="menu" aria-labelledby="helpBtn" hidden>
+          <button type="button" role="menuitem" data-help="tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 8v4l3 2"/></svg><span data-i18n="help.tour">Take The Tour</span></button>
+          <button type="button" role="menuitem" data-help="templates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span data-i18n="help.templates">Start From A Template</span></button>
+          <a role="menuitem" href="/voicebox/guides/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h6"/></svg><span data-i18n="help.guides">Guides</span></a>
+          <a role="menuitem" href="/voicebox/faq/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9.5a2 2 0 0 1 4 .3c0 1.2-2 1.5-2 2.7"/></svg><span data-i18n="help.faq">FAQ</span></a>
+        </div>
       </div>
       <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>

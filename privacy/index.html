@@ -19,9 +19,9 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/main-BSb0yJA1.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/doc-EHrxxN9p.js"></script>
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-DmCVu96D.css">
+  <script type="module" crossorigin src="/voicebox/assets/main-C8TqXwbN.js"></script>
+  <script type="module" crossorigin src="/voicebox/assets/doc-BGw9l1hr.js"></script>
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/main-T73hK35f.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/doc-m5y2eyNI.css">
 </head>
 <body data-page="privacy">
@@ -45,6 +45,15 @@
         <button type="button" data-lang-btn="en" lang="en">EN</button>
         <button type="button" data-lang-btn="hi" lang="hi">हिंदी</button>
       </div>
+      <div class="help-wrap">
+        <button type="button" class="icon-btn help-btn" id="helpBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="helpMenu" data-i18n-aria="help.menu" data-i18n-title="help.btn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button>
+        <div class="help-menu" id="helpMenu" role="menu" aria-labelledby="helpBtn" hidden>
+          <button type="button" role="menuitem" data-help="tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7z"/><path d="M12 8v4l3 2"/></svg><span data-i18n="help.tour">Take The Tour</span></button>
+          <button type="button" role="menuitem" data-help="templates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><path d="M17 14v6M14 17h6"/></svg><span data-i18n="help.templates">Start From A Template</span></button>
+          <a role="menuitem" href="/voicebox/guides/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h6"/></svg><span data-i18n="help.guides">Guides</span></a>
+          <a role="menuitem" href="/voicebox/faq/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9.5a2 2 0 0 1 4 .3c0 1.2-2 1.5-2 2.7"/></svg><span data-i18n="help.faq">FAQ</span></a>
+        </div>
+      </div>
       <button type="button" class="icon-btn theme-btn" id="themeBtn" data-i18n-aria="nav.theme" data-i18n-title="nav.theme">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6z"/></svg>
@@ -58,7 +67,7 @@
   <h1><span data-lang="en">Privacy</span><span data-lang="hi">प्राइवेसी</span></h1>
   <p data-lang="en">The short version: your text stays on your device, and we do not track you.</p>
   <p data-lang="hi">छोटे में: आपका टेक्स्ट आपके डिवाइस पर रहता है, और हम आपको ट्रैक नहीं करते।</p>
-  <p class="updated">Last updated: 3 December 2026</p>
+  <p class="updated">Last updated: 4 December 2026</p>
 </header>
 <section data-lang="en">
   <h2>What Stays On Your Device</h2>
@@ -72,7 +81,7 @@
   <p>To run the voice, your browser downloads the voice model and voice files from Hugging Face (huggingface.co and its content network). Like any website, Hugging Face can see the IP address and browser details of that download request. No text you type is ever included in those requests. The speech to text (Whisper) and offline translation models are downloaded the same way, only when you use those tools; your audio, video and text are processed on your device and never uploaded.</p>
   <h2>What We Do Not Do</h2>
   <ul>
-    <li>We do not use analytics, tracking pixels or third-party cookies.</li>
+    <li>We do not use cookies, tracking pixels or advertising trackers, and we do not build a profile of you.</li>
     <li>We do not have accounts, and we do not collect names, emails or payment details.</li>
     <li>We do not send your text or audio to any server.</li>
   </ul>
@@ -86,6 +95,9 @@
     <li><strong>Pollinations fallback:</strong> if you allow it, the image prompt is sent to Pollinations without any account.</li>
   </ul>
   <p>Each service has its own privacy policy. Your audio, history and projects are never sent to any of them.</p>
+  <h2>Visitor Stats</h2>
+  <p>Visitor stats are switched off right now, so nothing is counted.</p>
+  <p>Visitor stats are only used when we switch them on, and then only one of two cookie-free services: Cloudflare Web Analytics (cloudflareinsights.com) or GoatCounter (goatcounter.com). Neither sets cookies or stores anything in your browser. They count page views, the page address without query strings, the referring site, country, browser, operating system, screen size and page load speed. Your IP address is used only to work out the country and is not stored with the count. Nothing you type, convert or make in the studio is ever included.</p>
   <h2>Advertising</h2>
   <p>Ads are currently switched off. If we turn on Google AdSense in the future, Google may use cookies to show ads, and we will update this page and ask for consent where the law requires it. Ads will never have access to the text in the studio.</p>
   <h2>Notifications</h2>
@@ -107,7 +119,7 @@
   <p>आवाज़ चलाने के लिए ब्राउज़र Hugging Face (huggingface.co और उसका कंटेंट नेटवर्क) से वॉइस मॉडल और आवाज़ की फ़ाइलें डाउनलोड करता है। किसी भी वेबसाइट की तरह Hugging Face उस डाउनलोड का IP पता और ब्राउज़र जानकारी देख सकता है। आपका लिखा टेक्स्ट इन अनुरोधों में कभी शामिल नहीं होता। स्पीच टू टेक्स्ट (Whisper) और ऑफ़लाइन अनुवाद के मॉडल भी इसी तरह, सिर्फ़ इन टूल के इस्तेमाल पर आते हैं; आपका ऑडियो, वीडियो और टेक्स्ट आपके डिवाइस पर ही रहता है।</p>
   <h2>हम क्या नहीं करते</h2>
   <ul>
-    <li>हम एनालिटिक्स, ट्रैकिंग पिक्सेल या थर्ड-पार्टी कुकीज़ इस्तेमाल नहीं करते।</li>
+    <li>हम कुकीज़, ट्रैकिंग पिक्सेल या विज्ञापन ट्रैकर इस्तेमाल नहीं करते, और आपकी कोई प्रोफ़ाइल नहीं बनाते।</li>
     <li>कोई अकाउंट नहीं है, और हम नाम, ईमेल या पेमेंट जानकारी नहीं लेते।</li>
     <li>हम आपका टेक्स्ट या ऑडियो किसी सर्वर पर नहीं भेजते।</li>
   </ul>
@@ -120,6 +132,9 @@
     <li><strong>AI तस्वीरें (आपका Cloudflare Worker):</strong> सीन से बना प्रॉम्प्ट आपके अपने Worker और Cloudflare को जाता है।</li>
     <li><strong>Pollinations:</strong> अगर आप चालू करें, तो प्रॉम्प्ट बिना खाते Pollinations को जाता है।</li>
   </ul>
+  <h2>विज़िटर आँकड़े</h2>
+  <p>अभी विज़िटर आँकड़े बंद हैं, इसलिए कोई गिनती नहीं होती।</p>
+  <p>विज़िटर आँकड़े सिर्फ़ तब चलते हैं जब हम उन्हें चालू करें, और तब भी दो बिना कुकी वाली सेवाओं में से एक से: Cloudflare Web Analytics (cloudflareinsights.com) या GoatCounter (goatcounter.com)। दोनों कोई कुकी नहीं लगाते और आपके ब्राउज़र में कुछ सेव नहीं करते। ये पेज व्यू, पेज का पता (query string के बिना), किस साइट से आए, देश, ब्राउज़र, ऑपरेटिंग सिस्टम, स्क्रीन का साइज़ और पेज लोड की गति गिनते हैं। आपका IP पता सिर्फ़ देश जानने के लिए इस्तेमाल होता है और गिनती के साथ सेव नहीं होता। स्टूडियो में आपका लिखा, बदला या बनाया कुछ भी इसमें कभी शामिल नहीं होता।</p>
   <h2>विज्ञापन</h2>
   <p>अभी विज्ञापन बंद हैं। अगर भविष्य में Google AdSense चालू होता है, तो Google विज्ञापन दिखाने के लिए कुकीज़ इस्तेमाल कर सकता है, और हम यह पेज अपडेट करेंगे तथा जहाँ कानून कहे वहाँ अनुमति लेंगे। विज्ञापनों को स्टूडियो के टेक्स्ट तक कभी पहुँच नहीं होगी।</p>
   <h2>सूचनाएँ</h2>
