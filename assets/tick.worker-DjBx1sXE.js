@@ -1,0 +1,1 @@
+const s=self,t=new Map;s.onmessage=a=>{const e=a.data;e.type==="start"?(clearInterval(t.get(e.id)),t.set(e.id,setInterval(()=>s.postMessage(e.id),Math.max(10,e.ms??1e3)))):(clearInterval(t.get(e.id)),t.delete(e.id))};

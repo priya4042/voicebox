@@ -20,19 +20,21 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/index-BuNBL1cy.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/theme-bWApnNm2.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/upload-ui-D7GNPxyq.js">
+  <script type="module" crossorigin src="/voicebox/assets/index-kqKX3605.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/theme-CypKym4o.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/upload-ui-CC_Kwafk.js">
   <link rel="modulepreload" crossorigin href="/voicebox/assets/keys-Du_r9Y-f.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/download-H-0vxeLd.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/imagelib-x9vPpJl5.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/ai-errors-Cy6q9Dr7.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/work-DK9gh6qb.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/download-CoTxMQkO.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/imagelib-GroeauKk.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/ai-errors-AFVerIpd.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/player-xuLpyBgA.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/work-BkhJrfiD.js">
   <link rel="modulepreload" crossorigin href="/voicebox/assets/pastein-CYviStuq.js">
   <link rel="modulepreload" crossorigin href="/voicebox/assets/chapters-B8wIftOW.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/engine-d8PDZ_PV.js">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/theme-Dsf5H7-z.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/index-Dri5XXJm.css">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/soundcheck-D6YjUt7O.js">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/theme-ndiZBI4t.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/soundcheck-CiMXIOzX.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/index-Bz-udcsa.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/features-BiuPyH4i.css">
 </head>
 <body data-page="studio">
@@ -286,6 +288,7 @@
                 <label for="engineSelect" data-i18n="console.engine">Voice Engine</label>
                 <select id="engineSelect"></select>
                 <p class="hint" data-i18n="console.engineNote">Changing the engine reloads the page.</p>
+              <button type="button" class="btn btn-ghost btn-sm" id="soundCheckBtn2" data-i18n="snd.check">Sound Check</button>
               </div>
               <p class="hint" data-i18n="console.pitchNote">Pitch control is not offered.</p>
             </div>
@@ -313,20 +316,26 @@
             <canvas id="runOrb" aria-hidden="true"></canvas>
             <div class="run-center">
               <span class="run-pct" id="runPct">0%</span>
-              <span class="run-part mono" id="runPart"></span>
+              <span class="run-part" id="runPart"></span>
             </div>
           </div>
           <div class="run-info">
+            <p class="run-stage" id="runStage"><span class="run-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="runStageText"></span></p>
             <p class="run-status" id="runStatus" aria-live="off"></p>
             <dl class="run-stats">
-              <div><dt data-i18n="monitor.elapsed">Elapsed</dt><dd class="mono" id="runElapsed">00:00</dd></div>
-              <div><dt data-i18n="monitor.left">Time Left</dt><dd id="runLeft">–</dd></div>
+              <div><dt data-i18n="monitor.elapsed">Elapsed</dt><dd id="runElapsed">00:00</dd></div>
+              <div><dt data-i18n="monitor.left">Time Left</dt><dd id="runLeft">-</dd></div>
+              <div><dt data-i18n="run.engine">Engine</dt><dd id="runEngine">-</dd></div>
             </dl>
+            <p class="run-note" id="runNote" role="status" hidden></p>
             <div class="run-listen" id="runListen" hidden>
               <span class="listen-badge"><span class="live-dot"></span><span data-i18n="monitor.canListen">You Can Start Listening Now</span></span>
               <button type="button" class="btn btn-cue btn-sm" id="listenBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span id="listenLabel" data-i18n="monitor.listenNow">Listen Now</span></button>
             </div>
-            <button type="button" class="btn btn-text btn-sm run-cancel" id="cancelBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg><span data-i18n="console.cancel">Cancel</span></button>
+            <div class="run-actions">
+              <button type="button" class="btn btn-ghost btn-sm run-pause" id="pauseBtn"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="i-resume" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span id="pauseLabel" data-i18n="run.pause">Pause</span></button>
+              <button type="button" class="btn btn-text btn-sm run-cancel" id="cancelBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg><span data-i18n="run.stop">Stop</span></button>
+            </div>
           </div>
           <div class="run-tape" id="runTape" aria-hidden="true"></div>
           <div class="sr-only" role="progressbar" id="runBar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progress"></div>
@@ -354,8 +363,17 @@
               <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
             </button>
             <canvas class="wave" id="wave" tabindex="0" role="slider" aria-valuemin="0" data-i18n-aria="monitor.seek"></canvas>
-            <span class="time mono" id="playTime">00:00 / 00:00</span>
+            <div class="play-side">
+              <span class="time" id="playTime">00:00 / 00:00</span>
+              <div class="lvm play-meter" id="playMeter"></div>
+            </div>
           </div>
+          <div class="play-alert" id="playAlert" role="alert" hidden>
+            <p id="playAlertText"></p>
+            <button type="button" class="btn btn-signal btn-sm" id="tapPlayBtn" data-i18n="snd.tapToPlay">Tap To Play</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="soundCheckBtn" data-i18n="snd.check">Sound Check</button>
+          </div>
+          <ol class="chapter-list" id="chapterList" hidden></ol>
           <p class="loud-readout mono" id="loudReadout" hidden></p>
           <p class="live-caption" id="liveCaption" aria-live="off"><span class="lc-speaker" id="liveSpeaker"></span><span id="liveText"></span></p>
           <div class="done-actions">
