@@ -16,17 +16,17 @@
 <link rel="apple-touch-icon" href="/voicebox/icons/apple-touch-icon.png">
 <link rel="manifest" href="/voicebox/manifest.webmanifest">
 <script src="/voicebox/theme-init.js"></script>
-  <script type="module" crossorigin src="/voicebox/assets/projects-BYSPmPI4.js"></script>
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/theme-Cd93CuYS.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/upload-ui-Csc0O8NQ.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/wav-Phxxx8l2.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/download-tZoBiSN_.js">
+  <script type="module" crossorigin src="/voicebox/assets/projects-2IgXKU-Y.js"></script>
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/theme-CXplr2LD.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/upload-ui-WsIypQXw.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/wav-HkfjSDTn.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/download-CI-na904.js">
   <link rel="modulepreload" crossorigin href="/voicebox/assets/keys-Du_r9Y-f.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/ai-errors-CwFiJF_D.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/thumbtext-BM4OL5z9.js">
-  <link rel="modulepreload" crossorigin href="/voicebox/assets/series-fMO1tJn8.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/ai-errors-CSn7ED8-.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/thumbtext-DtgS1Ewt.js">
+  <link rel="modulepreload" crossorigin href="/voicebox/assets/series-giY3jsVN.js">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/theme-ndiZBI4t.css">
-  <link rel="stylesheet" crossorigin href="/voicebox/assets/wav-CdYhmZ2j.css">
+  <link rel="stylesheet" crossorigin href="/voicebox/assets/wav-Chy2COTC.css">
   <link rel="stylesheet" crossorigin href="/voicebox/assets/storyseries-rtWfMDlz.css">
 </head>
 <body data-page="projects">
@@ -77,6 +77,17 @@
   <a class="btn btn-signal" href="/voicebox/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="proj.new">New Project</span></a>
   <button type="button" class="btn btn-ghost" id="projImport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg><span data-i18n="proj.import">Import Project</span></button>
 </div>
+<section class="move-card" id="moveCard" aria-labelledby="moveHead">
+  <div class="move-text">
+    <h2 id="moveHead" data-i18n="move.title">Move My Projects To Desktop</h2>
+    <p id="moveHint" data-i18n="move.hint">Packs every story, its audio, pictures, projects and settings from this browser into one file. Open that file in VoiceBox Studio for Windows with File, Move Projects From Website. Your API keys are not included.</p>
+  </div>
+  <div class="tool-row">
+    <button type="button" class="btn btn-signal btn-sm" id="moveExport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="move.export">Download Move File</span></button>
+    <button type="button" class="btn btn-ghost btn-sm" id="moveImport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg><span data-i18n="move.import">Bring In A Move File</span></button>
+  </div>
+  <div class="move-status" id="moveStatus" role="status" hidden><span class="move-spin" aria-hidden="true"></span><span id="moveStatusText"></span></div>
+</section>
 <section class="ss-page" id="storySeries" hidden aria-labelledby="ssPageHead">
   <h2 id="ssPageHead" data-i18n="ss.pageTitle">Story Series</h2>
   <ul class="ss-page-list" id="storySeriesList"></ul>
